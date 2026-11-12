@@ -197,8 +197,11 @@
       part.ink = el('path', { d, 'stroke-width': w }, ink);
       part.len = part.ink.getTotalLength();
       part.ink.style.strokeDasharray = `${part.len} ${part.len}`;
-      for (const [T, k] of HOT) part.trails.push({ T, k, el: el('path', { d, 'stroke-width': w }, heat) });
-      for (const [T, k] of HALO) part.trails.push({ T, k, el: el('path', { d, 'stroke-width': w * 1.6 }, halo) });
+      // Round ends (style.css), so a trail tapers off behind the pen instead of stopping square.
+      // The glow is wider than the line, so its round front is pulled back (ahead) to end where
+      // the line's own round end does, under the tip.
+      for (const [T, k] of HOT) part.trails.push({ T, k, ahead: 0, el: el('path', { d, 'stroke-width': w }, heat) });
+      for (const [T, k] of HALO) part.trails.push({ T, k, ahead: w * 0.3, el: el('path', { d, 'stroke-width': w * 1.6 }, halo) });
       el('path', { d, 'stroke-width': w * 1.25 }, near);
       el('path', { d, 'stroke-width': w * 1.8 }, far);
       return part;
@@ -252,8 +255,10 @@
         for (const tr of part.trails) {
           tr.el.style.visibility = part.fade > 0 ? 'visible' : 'hidden';
           if (!(part.fade > 0)) continue;
-          const [a, w] = hot(part, tr.T);
-          tr.el.style.strokeDasharray = `${w} ${part.len + tr.T}`;
+          let [a, w] = hot(part, tr.T);
+          if (!part.back) w -= tr.ahead;
+          else if (part.len - part.s >= tr.T) [a, w] = [a + tr.ahead, w - tr.ahead];
+          tr.el.style.strokeDasharray = `${Math.max(0.001, w)} ${part.len + tr.T}`;
           tr.el.style.strokeDashoffset = -a;
           tr.el.style.opacity = tr.k * part.fade;
         }

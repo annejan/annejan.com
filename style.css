@@ -69,6 +69,7 @@ html.ajb-draw #mark { visibility: hidden; }
 /* The hot trail behind the pen, its glow, the glowing tip, and at the end the whole line as a
    neon tube, all in the neon's cyan. */
 .mark-draw .hot, .mark-draw .halo, .mark-draw .neon { stroke: var(--cyan); }
+.mark-draw .hot, .mark-draw .halo { stroke-linecap: round; }
 .mark-draw .neon { stroke-linecap: round; opacity: 0; }
 .mark-draw .neon .far { opacity: 0.55; }
 .mark-draw .logo { fill: var(--fg); opacity: 0; }
