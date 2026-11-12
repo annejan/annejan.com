@@ -60,9 +60,22 @@
   const ROUND = 6;        // points on either side over which a curve's radius is measured
   // Behind the pen the line is hot, and cools to white: layers of cyan on it (units behind the
   // pen, strength), softly blurred into each other, and a glow around it, which cool off when the
-  // pen has left the part.
-  const HOT = [[30, 0.22], [70, 0.22], [120, 0.22], [180, 0.2], [250, 0.18]];
-  const HALO = [[100, 1], [260, 0.6]];
+  // pen has left the part. Many thin layers, so the heat dies off smoothly: together they follow
+  // top x (1 - distance / length)^power, from the pen to nothing.
+  function ramp(n, length, top, power) {
+    const layers = [];
+    let under = 0;  // the strength of the layers already laid, further from the pen
+    for (let b = 1; b <= n; b++) {
+      const T = (length * (n + 1 - b)) / n;
+      const mid = (length * (n + 0.5 - b)) / n;
+      const want = top * (1 - mid / length) ** power;
+      layers.push([T, 1 - (1 - want) / (1 - under)]);
+      under = want;
+    }
+    return layers;
+  }
+  const HOT = ramp(12, 280, 0.68, 1.3);
+  const HALO = ramp(10, 340, 0.97, 1.6);
   const COOL = 300;       // ms
   const TIP_OFF = 150;    // ms: the tip fades when the pen leaves the paper, and comes back
   // When both lines are down the drawing switches on like the neon of the address: it goes dark as
