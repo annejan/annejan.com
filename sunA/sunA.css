@@ -1,0 +1,14 @@
+/* The sunA download page (site.py in github.com/annejan/sunA writes it). Shared layout comes from /style.css. */
+
+.app .lede { color: var(--fg); font-size: 20px; line-height: 1.5; margin: 0 0 16px; text-wrap: balance; }
+.song { margin: 0 0 28px; }
+.song h4 { margin: 0; color: var(--fg); font-size: 15px; }
+.song .when { margin: 2px 0 8px; color: var(--muted); font-size: 12px; letter-spacing: 1px; }
+.song audio { display: block; width: 100%; margin: 0 0 8px; }
+.song .get { margin: 0; }
+.song .get a { margin-right: 16px; text-decoration: underline; text-decoration-color: var(--muted);
+  text-underline-offset: 2px; }
+.song .voices { margin: 6px 0 0; color: var(--muted); font-size: 12px; }
+.made { margin-top: 40px; color: var(--muted); font-size: 12px; font-style: italic; }
+/* The links in the side column stand out by more than colour (WCAG 1.4.1). */
+aside li a { text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 2px; }

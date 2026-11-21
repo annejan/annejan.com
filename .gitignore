@@ -1,2 +1,6 @@
 old/
 node_modules/
+# the sunA songs: uploaded to the server, too big for git (written by site.py in github.com/annejan/sunA)
+sunA/radio/
+sunA/dj/
+sunA/lyrics/

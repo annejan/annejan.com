@@ -24,13 +24,14 @@ const axeSource = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 
 const BASE = process.argv[2] || 'http://localhost:8000';
 const SITE = 'https://annejan.com';
-const PAGES = ['/', '/portfolio/', '/portfolio/nl/', '/portfolio/uk/', '/portfolio/de/', '/konsool/', '/portals/', '/tic80/', '/ai-key/', '/error/404.html'];
+const PAGES = ['/', '/portfolio/', '/portfolio/nl/', '/portfolio/uk/', '/portfolio/de/', '/konsool/', '/portals/', '/tic80/', '/ai-key/', '/sunA/', '/error/404.html'];
 // On the server, but not in this repository: the old demos, talks and the 40 page. Checked on
 // the live site when it can be reached, and only as a warning: it is not this repository's.
 const ELSEWHERE = ['/40/', '/media/360/', '/media/The%20Badge%20Is%20the%20Demo.odp', '/bagger/', '/baggerParty/',
   '/kansloos/', '/kansloosParty/', '/html5/instafail/', '/html5/instafailParty/'];
-// Whole directories of it: the local copies of the talks.
-const ELSEWHERE_DIRS = ['/media/talks/'];
+// Whole directories of it: the local copies of the talks,
+// and the sunA songs (radio/, dj/, lyrics/: 270 MB of MP3s, uploaded, not in git).
+const ELSEWHERE_DIRS = ['/media/talks/', '/sunA/radio/', '/sunA/dj/', '/sunA/lyrics/'];
 const isElsewhere = (path) => ELSEWHERE.includes(path) || ELSEWHERE_DIRS.some((d) => path.startsWith(d));
 // Anchors that a script answers, not an id: annejan.com/#demo starts the demo (site.js), #draw
 // draws the monogram (fx/ajb-draw.js), #trace starts the tracing game (fx/trace.js).
