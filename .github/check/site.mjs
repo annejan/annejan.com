@@ -30,8 +30,8 @@ const PAGES = ['/', '/portfolio/', '/portfolio/nl/', '/portfolio/uk/', '/portfol
 const ELSEWHERE = ['/40/', '/media/360/', '/media/The%20Badge%20Is%20the%20Demo.odp', '/bagger/', '/baggerParty/',
   '/kansloos/', '/kansloosParty/', '/html5/instafail/', '/html5/instafailParty/'];
 // Whole directories of it: the local copies of the talks,
-// and the sunA songs (radio/, dj/, lyrics/: 270 MB of MP3s, uploaded, not in git).
-const ELSEWHERE_DIRS = ['/media/talks/', '/sunA/radio/', '/sunA/dj/', '/sunA/lyrics/'];
+// and the sunA songs (radio/, dj/, lyrics/, mod/: about 300 MB of MP3s and modules, uploaded, not in git).
+const ELSEWHERE_DIRS = ['/media/talks/', '/sunA/radio/', '/sunA/dj/', '/sunA/lyrics/', '/sunA/mod/'];
 const isElsewhere = (path) => ELSEWHERE.includes(path) || ELSEWHERE_DIRS.some((d) => path.startsWith(d));
 // Anchors that a script answers, not an id: annejan.com/#demo starts the demo (site.js), #draw
 // draws the monogram (fx/ajb-draw.js), #trace starts the tracing game (fx/trace.js).
