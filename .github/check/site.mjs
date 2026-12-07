@@ -24,7 +24,7 @@ const axeSource = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 
 const BASE = process.argv[2] || 'http://localhost:8000';
 const SITE = 'https://annejan.com';
-const PAGES = ['/', '/portfolio/', '/portfolio/nl/', '/portfolio/uk/', '/portfolio/de/', '/konsool/', '/portals/', '/tic80/', '/ai-key/', '/sunA/', '/error/404.html'];
+const PAGES = ['/', '/portfolio/', '/portfolio/nl/', '/portfolio/uk/', '/portfolio/de/', '/konsool/', '/portals/', '/retro/', '/tic80/', '/ai-key/', '/sunA/', '/error/404.html'];
 // On the server, but not in this repository: the old demos, talks and the 40 page. Checked on
 // the live site when it can be reached, and only as a warning: it is not this repository's.
 const ELSEWHERE = ['/40/', '/media/360/', '/media/The%20Badge%20Is%20the%20Demo.odp', '/bagger/', '/baggerParty/',
@@ -34,8 +34,9 @@ const ELSEWHERE = ['/40/', '/media/360/', '/media/The%20Badge%20Is%20the%20Demo.
 const ELSEWHERE_DIRS = ['/media/talks/', '/sunA/radio/', '/sunA/dj/', '/sunA/lyrics/', '/sunA/mod/'];
 const isElsewhere = (path) => ELSEWHERE.includes(path) || ELSEWHERE_DIRS.some((d) => path.startsWith(d));
 // Anchors that a script answers, not an id: annejan.com/#demo starts the demo (site.js), #draw
-// draws the monogram (fx/ajb-draw.js), #trace starts the tracing game (fx/trace.js).
-const SCRIPTED = ['/#demo', '/#draw', '/#trace'];
+// draws the monogram (fx/ajb-draw.js), #trace starts the tracing game (fx/trace.js). And
+// /konsool/#<slug> opens that app's card, which konsool.js makes (/retro/ links to two).
+const SCRIPTED = ['/#demo', '/#draw', '/#trace', '/konsool/#com.annejan.openlara', '/konsool/#com.annejan.redalert'];
 
 // The Content-Security-Policy .htaccess sets for a path: the first <If "%{REQUEST_URI} =~ m#..#">
 // block that matches it. The test server sends none of its own. Over plain http (the test

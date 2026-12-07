@@ -1,0 +1,28 @@
+/* /retro/: the sessions' messages and quotes */
+.chat { list-style: none; padding: 0; margin: 0 0 16px; }
+.chat li { border-left: 2px solid var(--cyan); padding: 4px 0 4px 12px; margin-bottom: 8px; }
+.chat q { quotes: none; }
+.chat cite { display: block; color: var(--muted); font-size: 12px; font-style: normal; margin-top: 2px; }
+.app blockquote { margin: 0 0 16px; padding: 4px 0 4px 16px; border-left: 2px solid var(--rule); }
+.app blockquote p { margin: 0 0 4px; }
+.app blockquote footer { color: var(--muted); font-size: 12px; }
+.app h4 { margin: 24px 0 12px; }
+.clock { width: 100%; }
+.clock thead th { color: var(--muted); font-weight: normal; font-size: 12px; }
+.weekend .day th { color: var(--cyan); font-size: 11px; letter-spacing: 3px; text-transform: uppercase; font-weight: normal; padding-top: 16px; }
+.weekend th[scope="row"] { font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (min-width: 700px) { .clock td:nth-child(2), .clock td:nth-child(3) { white-space: nowrap; } }
+.clock { table-layout: auto; }
+.clock th, .clock td { overflow-wrap: anywhere; }
+
+/* The dateline, the numbers of the weekend, and the first prompts */
+.byline { margin: 16px 0 0; color: var(--muted); font-size: 12px; letter-spacing: 1px; }
+.numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(130px, 100%), 1fr)); gap: 12px; margin: 20px 0; }
+.numbers div { border-top: 2px solid var(--cyan); padding-top: 8px; }
+.numbers dt { color: var(--fg); font-size: 24px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.numbers dd { margin: 4px 0 0; color: var(--muted); font-size: 12px; }
+.prompts { padding-left: 24px; margin: 0 0 16px; }
+.prompts li { margin-bottom: 6px; }
+.prompts q { quotes: none; color: var(--fg); }
+.prompts small { color: var(--muted); }
+@media (max-width: 699px) { .clock th, .clock td { white-space: normal; padding-right: 8px; font-size: 13px; } }

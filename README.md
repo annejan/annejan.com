@@ -13,6 +13,7 @@ pages need nothing inline, so they run under a strict Content-Security-Policy.
 | `portfolio/` | The CV, in English, Dutch (`nl/`), Ukrainian (`uk/`) and German (`de/`) |
 | `ai-key/` | The AI key: the Copilot key of a Linux laptop, on its own NPU |
 | `konsool/`, `portals/`, `tic80/` | The Konsool app store and two apps, installed over WebUSB (BadgeLink) |
+| `retro/` | The retro weekend: six PC classics ported to the Tanmatsu, and how |
 | `fx/`, `demo.js`, `demo/`, `c64.js` | Effects, the demo and the other things to find |
 | `sunA/` | The sunA songs to listen to and download (written by `code/site.py` in [sunA](https://github.com/annejan/sunA); the MP3s are not in git) |
 | `error/` | The 404 page |

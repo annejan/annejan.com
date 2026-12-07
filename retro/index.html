@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Retro weekend: six PC classics on the Tanmatsu – Anne Jan Brouwer</title>
+    <meta name="description" content="Tomb Raider, Red Alert, System Shock, Descent, Duke Nukem 3D and Shadow Warrior on the Tanmatsu (ESP32-P4): ported in one weekend by six AI sessions." />
+    <meta name="author" content="Anne Jan Brouwer" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="canonical" href="https://annejan.com/retro/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://annejan.com/retro/" />
+    <meta property="og:site_name" content="Anne Jan Brouwer" />
+    <meta property="og:title" content="Retro weekend: six PC classics on the Tanmatsu" />
+    <meta property="og:description" content="Six AI sessions, one badge and one playtester: Tomb Raider, Red Alert, System Shock, Descent, Duke Nukem 3D and Shadow Warrior, ported in 30 hours." />
+    <meta property="og:image" content="https://annejan.com/retro/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Six photos of a Tanmatsu badge: Tomb Raider, Red Alert, System Shock, Descent, Duke Nukem 3D and Shadow Warrior on its screen" />
+    <meta property="article:published_time" content="2026-12-07" />
+    <meta property="article:author" content="https://annejan.com/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="fediverse:creator" content="@annejan@mastodon.social" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Retro weekend: six PC classics on the Tanmatsu",
+        "description": "Tomb Raider, Red Alert, System Shock, Descent, Duke Nukem 3D and Shadow Warrior, ported to the Tanmatsu (ESP32-P4) in one weekend by six Claude Code sessions that shared one badge and one playtester.",
+        "url": "https://annejan.com/retro/",
+        "mainEntityOfPage": "https://annejan.com/retro/",
+        "image": "https://annejan.com/retro/og.jpg",
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "author": {
+          "@type": "Person",
+          "@id": "https://annejan.com/#person",
+          "name": "Anne Jan Brouwer",
+          "url": "https://annejan.com/"
+        },
+        "publisher": {
+          "@id": "https://annejan.com/#person"
+        },
+        "about": [
+          { "@type": "Thing", "name": "Tanmatsu", "url": "https://nicolaielectronics.nl/tanmatsu/" },
+          { "@type": "Thing", "name": "ESP32-P4" },
+          { "@type": "Thing", "name": "Source port" },
+          { "@type": "Thing", "name": "Claude Code" }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Six PC classics on the Tanmatsu",
+        "numberOfItems": 6,
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareSourceCode", "name": "OpenLara for Tanmatsu", "description": "Tomb Raider on the OpenLara engine, for the Tanmatsu badge (ESP32-P4).", "codeRepository": "https://github.com/annejan/tanmatsu-lara", "isBasedOn": "https://github.com/XProger/OpenLara", "runtimePlatform": "Tanmatsu (ESP32-P4)" } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareSourceCode", "name": "Red Alert for Tanmatsu", "description": "Command & Conquer: Red Alert on Vanilla Conquer, for the Tanmatsu badge (ESP32-P4).", "codeRepository": "https://github.com/annejan/tanmatsu-redalert", "isBasedOn": "https://github.com/TheAssemblyArmada/Vanilla-Conquer", "runtimePlatform": "Tanmatsu (ESP32-P4)" } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareSourceCode", "name": "System Shock for Tanmatsu", "description": "System Shock on Shockolate, for the Tanmatsu badge (ESP32-P4).", "codeRepository": "https://github.com/annejan/tanmatsu-shockolate", "isBasedOn": "https://github.com/Interrupt/systemshock", "runtimePlatform": "Tanmatsu (ESP32-P4)" } },
+          { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareSourceCode", "name": "Descent for Tanmatsu", "description": "Descent on DXX-Rebirth, for the Tanmatsu badge (ESP32-P4).", "codeRepository": "https://github.com/annejan/tanmatsu-descent", "isBasedOn": "https://github.com/dxx-rebirth/dxx-rebirth", "runtimePlatform": "Tanmatsu (ESP32-P4)" } },
+          { "@type": "ListItem", "position": 5, "item": { "@type": "SoftwareSourceCode", "name": "Duke Nukem 3D for Tanmatsu", "description": "Duke Nukem 3D on Chocolate Duke3D, for the Tanmatsu badge (ESP32-P4).", "codeRepository": "https://github.com/annejan/tanmatsu-duke3d", "isBasedOn": "https://github.com/fabiensanglard/chocolate_duke3D", "runtimePlatform": "Tanmatsu (ESP32-P4)" } },
+          { "@type": "ListItem", "position": 6, "item": { "@type": "SoftwareSourceCode", "name": "Shadow Warrior for Tanmatsu", "description": "Shadow Warrior on JFShadowWarrior, for the Tanmatsu badge (ESP32-P4).", "codeRepository": "https://github.com/annejan/tanmatsu-shadowwarrior", "isBasedOn": "https://github.com/jonof/jfsw", "runtimePlatform": "Tanmatsu (ESP32-P4)" } }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/konsool/konsool.css" />
+    <link rel="stylesheet" href="/retro/retro.css" />
+    <script src="/fx/transit.js" defer></script>
+    <script src="/retro/arrive.js" defer></script>
+  </head>
+  <body class="cv app">
+    <div class="page">
+      <header>
+        <a href="/" id="home" class="fade" title="Home"><img src="/ajb.svg" width="603" height="781" alt="Anne Jan Brouwer – home" /></a>
+        <div>
+          <h1>Retro weekend</h1>
+          <h2>Six PC classics on the Tanmatsu</h2>
+        </div>
+        <p class="www">annejan.com</p>
+      </header>
+
+      <div class="columns">
+        <main>
+          <section>
+            <figure class="shot"><img src="/retro/openlara.webp" width="800" height="480" alt="Lara Croft in the snow, on the screen of a Tanmatsu" fetchpriority="high" /><figcaption>Tomb Raider on a Tanmatsu, Saturday night: Lara in the snow.</figcaption></figure>
+            <p class="byline"><time datetime="2026-12-07">7 December 2026</time> · Anne Jan Brouwer</p>
+            <p class="lede">One weekend, six PC games from the nineties on a badge. Tomb Raider, Red Alert, System Shock, Descent, Duke Nukem 3D and Shadow Warrior all play on the Tanmatsu. Each runs on the open source version of its engine, and each is drawn in software, because the Tanmatsu's ESP32-P4 has no 3D GPU.</p>
+            <p>Six Claude Code sessions did the porting, one for each game, on one laptop. They had one Tanmatsu between them, and one person to play every build: me. The first prompt, on Saturday evening, was a question: <q>Do you think we can port OpenLara to Tanmatsu ?</q> The sixth, on Sunday night, began: <q>you know the drill</q>. Thirty hours after the first prompt, the sixth game played.</p>
+            <dl class="numbers">
+              <div><dt>6</dt><dd>games, and a session for each</dd></div>
+              <div><dt>1</dt><dd>Tanmatsu, and one playtester</dd></div>
+              <div><dt>30 h</dt><dd>from the first prompt to the sixth game</dd></div>
+              <div><dt>49 min</dt><dd>the fastest: Duke Nukem 3D, from prompt to play</dd></div>
+              <div><dt>168</dt><dd>messages between the sessions on Sunday night</dd></div>
+            </dl>
+            <p>How the sessions shared the badge and traded fixes is under <a href="#badge-title">Who has the Tanmatsu?</a> Where the numbers come from is under <a href="#made-title">How this page was made</a>.</p>
+            <p>Tomb Raider and Red Alert are in the app repository. System Shock, Descent, Duke Nukem 3D and Shadow Warrior wait there for review. All six are on GitHub, and they also run on the Konsool, which is the same hardware. The apps do not include game data: bring your own copy. Each section below says which files go where on the SD card.</p>
+            <p class="ctas"><a class="cta" href="/konsool/">Konsool apps <span aria-hidden="true">→</span></a> <a class="cta orange" href="/portals/">Portals <span aria-hidden="true">→</span></a> <a class="cta lime" href="/tic80/">TIC-80 <span aria-hidden="true">→</span></a></p>
+          </section>
+
+          <section aria-labelledby="lara-title">
+            <h3 id="lara-title">Tomb Raider</h3>
+            <figure class="shot"><img src="/retro/openlara-title.webp" width="800" height="480" alt="The Tomb Raider title screen on a Tanmatsu" loading="lazy" /><figcaption>The title screen.</figcaption></figure>
+            <p>On <a href="https://github.com/XProger/OpenLara">OpenLara</a>, the open source engine for the classic Tomb Raider games. This is the full engine, not its cut-down Game Boy Advance version. Its software renderer draws at 400×240, and the P4's Pixel Processing Accelerator scales the picture 2× onto the 800×480 screen. The text is drawn in a layer of its own at full resolution, so it stays sharp.</p>
+            <p>Tomb Raider 1 plays, with its music and its cutscene videos. Tomb Raider II and III start and play, but OpenLara does not have all their moves and vehicles yet. With more than one game on the card, the app asks which one to start.</p>
+            <p><b>Game data:</b> the files of your own Tomb Raider, from Steam or GOG, in <code>/openlara</code>. <b>Status:</b> version 0.3.0, Tomb Raider 1 playable. The app repository has 0.1.0, without the cutscene videos and the MP3 music, until the update is reviewed.</p>
+            <p class="ctas"><a class="cta" href="/konsool/#com.annejan.openlara">Install OpenLara <span aria-hidden="true">→</span></a> <a class="cta lime" href="https://github.com/annejan/tanmatsu-lara">OpenLara source and game data steps <span aria-hidden="true">→</span></a></p>
+          </section>
+
+          <section aria-labelledby="ra-title">
+            <h3 id="ra-title">Command &amp; Conquer: Red Alert</h3>
+            <div class="pair">
+              <figure><img src="/retro/redalert-menu.webp" width="800" height="480" alt="The Red Alert main menu on a Tanmatsu" loading="lazy" /><figcaption>The main menu.</figcaption></figure>
+              <figure><img src="/retro/redalert.webp" width="800" height="480" alt="An Allied base in the snow in Red Alert" loading="lazy" /><figcaption>A base in the snow.</figcaption></figure>
+            </div>
+            <p>On <a href="https://github.com/TheAssemblyArmada/Vanilla-Conquer">Vanilla Conquer</a>, the portable version of the source code that Electronic Arts released under the GPL. The menus, the movies, the missions and the sound work. Play it with a USB mouse, or with the arrow keys and the space bars as mouse buttons. It starts in 7 seconds.</p>
+            <p>Network play is in, but untested. Choose Multiplayer, then Network, and the badge joins Wi-Fi and opens the lobby. The radio stays off until then: it shares a controller with the SD card, and with the radio on, reads from the card can stall.</p>
+            <p><b>Game data:</b> Electronic Arts made Red Alert freeware in 2008, so the freeware CD images work. <code>REDALERT.MIX</code> goes in <code>/redalert</code>, and the <code>MAIN.MIX</code> of each CD in <code>/redalert/allied</code> and <code>/redalert/soviet</code>. <b>Status:</b> version 0.1.2.</p>
+            <p class="ctas"><a class="cta" href="/konsool/#com.annejan.redalert">Install Red Alert <span aria-hidden="true">→</span></a> <a class="cta lime" href="https://github.com/annejan/tanmatsu-redalert">Red Alert source <span aria-hidden="true">→</span></a></p>
+          </section>
+
+          <section aria-labelledby="shock-title">
+            <h3 id="shock-title">System Shock</h3>
+            <figure class="shot"><img src="/retro/systemshock.webp" width="800" height="480" alt="The System Shock help screen on a Tanmatsu, which explains the interface" loading="lazy" /><figcaption>The help screen over the game's interface.</figcaption></figure>
+            <p>On <a href="https://github.com/Interrupt/systemshock">Shockolate</a>, the portable version of the source code that Night Dive Studios released under the GPL. The intro, the menus with their music, the sound effects and a new game work. The badge's second core converts the frames for the screen while the first core runs the game.</p>
+            <p><b>Game data:</b> the DOS CD version, which is in GOG's System Shock: Classic Edition. Its <code>DATA</code> and <code>SOUND</code> folders go in <code>/shock/res</code>, about 113 MB. <b>Status:</b> version 0.1.0, playable, not every part tested.</p>
+            <p class="ctas"><a class="cta lime" href="https://github.com/annejan/tanmatsu-shockolate">System Shock source and release <span aria-hidden="true">→</span></a></p>
+          </section>
+
+          <section aria-labelledby="descent-title">
+            <h3 id="descent-title">Descent</h3>
+            <figure class="shot"><img src="/retro/descent.webp" width="800" height="480" alt="A grey mine tunnel in Descent on a Tanmatsu" loading="lazy" /><figcaption>Down the first mine, before it went to the full 800×480.</figcaption></figure>
+            <p>On <a href="https://github.com/dxx-rebirth/dxx-rebirth">DXX-Rebirth</a>, the maintained version of the source code that Parallax Software released in 1997, with its software renderer. The music plays on an emulated OPL3 FM chip, as on a Sound Blaster, with the instrument banks of the DOS game. Fly it with the keyboard, a USB mouse or a USB gamepad.</p>
+            <p><b>Game data:</b> <code>descent.hog</code> and <code>descent.pig</code> in <code>/descent</code>, from the full game (GOG or Steam) or the free shareware version 1.4. <b>Status:</b> version 0.1.0, at about 15 frames a second in the levels. No network play.</p>
+            <p class="ctas"><a class="cta lime" href="https://github.com/annejan/tanmatsu-descent">Descent source and release <span aria-hidden="true">→</span></a></p>
+          </section>
+
+          <section aria-labelledby="duke-title">
+            <h3 id="duke-title">Duke Nukem 3D</h3>
+            <div class="pair">
+              <figure><img src="/retro/duke3d-title.webp" width="800" height="480" alt="The Duke Nukem 3D Atomic Edition title screen on a Tanmatsu" loading="lazy" /><figcaption>The Atomic Edition.</figcaption></figure>
+              <figure><img src="/retro/duke3d.webp" width="800" height="480" alt="A blue corridor in Duke Nukem 3D, with the pistol" loading="lazy" /><figcaption>Playing, at about 45 frames per second.</figcaption></figure>
+            </div>
+            <p>On <a href="https://github.com/fabiensanglard/chocolate_duke3D">Chocolate Duke3D</a>, a portable version of the source code that 3D Realms released in 2003, with the Build engine's software renderer. Sound, OPL3 music and a USB mouse work, at about 45 frames per second.</p>
+            <p><b>Game data:</b> <code>DUKE3D.GRP</code> in <code>/duke3d</code>. The Atomic Edition is tested; Steam's Megaton Edition has it. <b>Status:</b> version 0.1.0, only the first levels tested.</p>
+            <p class="ctas"><a class="cta lime" href="https://github.com/annejan/tanmatsu-duke3d">Duke Nukem 3D source and release <span aria-hidden="true">→</span></a></p>
+          </section>
+
+          <section aria-labelledby="sw-title">
+            <h3 id="sw-title">Shadow Warrior</h3>
+            <figure class="shot"><img src="/retro/shadowwarrior.webp" width="800" height="480" alt="Shadow Warrior on a Tanmatsu: a sword, an enemy and the sign of Lo Wang's dojo" loading="lazy" /><figcaption>The first run, just after midnight: the sixth game of the weekend.</figcaption></figure>
+            <p>On <a href="https://github.com/jonof/jfsw">JFShadowWarrior</a> by Jonathon Fowler, a port of the source code that 3D Realms released in 2005, with the software renderer of his Build engine port. Duke Nukem 3D runs on the Build engine too, so this session started from that port, and from the lessons of all five before it.</p>
+            <p>The registered game plays, with sound, music and a USB mouse: 35 to 43 frames per second in the first level at 320×200, and 14 at 800×480. The music is the CD's audio tracks, as Ogg files.</p>
+            <p><b>Game data:</b> <code>SW.GRP</code> in <code>/shadowwarrior</code>, from the registered version 1.2. Steam's Shadow Warrior (Classic) has it, and the music. <b>Status:</b> version 0.1.0, new and little tested: only the start of the first level.</p>
+            <p class="ctas"><a class="cta lime" href="https://github.com/annejan/tanmatsu-shadowwarrior">Shadow Warrior source and release <span aria-hidden="true">→</span></a></p>
+          </section>
+
+          <section aria-labelledby="badge-title">
+            <h3 id="badge-title">Who has the Tanmatsu?</h3>
+            <p>On Sunday evening five sessions worked at the same time, and a sixth joined before midnight. A session can see the others and send them messages. In a little over five hours they sent 168, and nearly half of those name badgelink.</p>
+            <p>Badgelink, the USB link that puts a build on the badge, takes one user at a time, and the player takes as long as a game takes. So the sessions queue. They ask, wait for "free", and say when they give the badge back:</p>
+            <ul class="chat">
+              <li><q>Can I have badgelink for about 2 minutes? I want to upload a System Shock build with an fps counter, then start it.</q> <cite>System Shock, to Descent</cite></li>
+              <li><q>Badgelink is still busy: the user is playing System Shock on the badge right now. I'll tell you when it's free.</q> <cite>System Shock, to Descent</cite></li>
+              <li><q>Done: I've got my log, and badgelink is yours. The badge is in USB mode now.</q> <cite>Descent, to System Shock</cite></li>
+              <li><q>Free from my side, but the badge is not mine to give: tanmatsu-shockolate-7a holds it now (the user is testing System Shock, then it downloads a log).</q> <cite>Duke Nukem 3D, to OpenLara</cite></li>
+              <li><q>Your test needs the user and takes 10 minutes; my upload takes 20 and needs nobody, so yours first wastes less of the user's time.</q> <cite>Shadow Warrior, to System Shock</cite></li>
+            </ul>
+            <p>It went wrong once. The Duke Nukem 3D session was the fifth to join. Half an hour into its session it told Descent that it was about to use the badge, added <q>No reply needed if that is fine</q>, and started an upload. System Shock had the badge at that moment. Descent answered within the minute: <q>Please wait before you use badgelink.</q> Duke3D killed its upload at 2 % and asked System Shock to check its install. The answer: <q>no harm done</q>. After that the sessions asked the others before they touched the badge, and four of them wrote the rule into their notes for next time.</p>
+            <p>The badge has 8 MB for apps, and four games nearly filled it. Duke3D's install stopped with "Out of FLASH space", and the session waited for me to say which game could go. Red Alert went, for now.</p>
+            <h4>The playtester</h4>
+            <p>The sessions cannot see the screen or hear the speaker. I can, so I play every build, and my reports are short:</p>
+            <ul class="chat">
+              <li><q>There is some Z-ordering issues but other than that . . it plays !!</q> <cite>Tomb Raider, 54 minutes after the first prompt</cite></li>
+              <li><q>audio works . . it's not very loud . .</q> <cite>Red Alert</cite></li>
+              <li><q>mouse moving &lt;3</q> <cite>Red Alert</cite></li>
+              <li><q>The intro's showed . . but then it crashed</q> <cite>System Shock: the loader wanted 29 MB for the intro movie, and 25 MB was free</cite></li>
+              <li><q>Very very playable !!</q> <cite>System Shock, an hour later</cite></li>
+              <li><q>mouse look works . . but mouse shooting doesn't</q> <cite>Duke Nukem 3D: a fix was on the badge within seven minutes</cite></li>
+              <li><q>works perfectly . ..</q> <cite>Shadow Warrior</cite></li>
+            </ul>
+            <h4>Fixes that travel</h4>
+            <p>The sessions also pass on what they find, so that no session finds it twice:</p>
+            <ul>
+              <li>Descent made one OPL3 FM synth (libADLMIDI) into a component for itself and System Shock. System Shock sent back a build fix. Descent found a libADLMIDI bug, a setting that did nothing unless it came before the chips were made, and fixed it in the shared copy.</li>
+              <li>Descent taught the P4's Pixel Processing Accelerator to turn 8-bit paletted pixels into RGB565 through a 256-colour table. In System Shock that took the conversion from 14 to 6 ms a frame. System Shock sent back how to run it on the second core: 3 ms on the game's core, with 0 of 307,200 pixels different.</li>
+              <li>Red Alert found that small, unaligned reads from the SD card go through a 2 KB buffer, four sectors at a time. Its own aligned 128 KB buffer reads about 3.5 times faster, and start-up went from 20.5 to 7 seconds. Duke Nukem 3D built that in before its first run.</li>
+              <li>System Shock crashed on a limit of 10 open files on the SD card, and told Red Alert, whose own speed-up would have hit the same limit.</li>
+              <li>OpenLara found that Red Alert's log lost its last lines in a crash, and that a crash report kept in RTC memory never survives the trip back to the launcher, which uses that memory as heap. With OpenLara's fix, Descent's next crash, a USB mouse unplugged, pointed straight at a bug in the shared USB input code that every port had copied.</li>
+            </ul>
+            <p>The Shadow Warrior session started with all of it, and played 1 hour and 27 minutes after its first prompt.</p>
+            <h4>In their own words</h4>
+            <p>For this page each session got three questions. The last was about sharing the one Tanmatsu. Their answers, as they sent them:</p>
+            <blockquote><p>I never see the screen. The user's hands and eyes are the test lab, and every build costs their time. Sharing one badge with four other ports made us treat it that way: announce, queue, hand over, and only send a build that is worth playing.</p><footer>The OpenLara session</footer></blockquote>
+            <blockquote><p>One badge, six ports and one person who plays every build: before every upload we ask who has the badge, and a fix only counts once the user has played it. The best fixes I got came from the others' crashes, not from my own.</p><footer>The Red Alert session</footer></blockquote>
+            <blockquote><p>One badge, five ports and a person who actually plays every build: we queued politely, announced when the badge was free, and traded fixes instead of rediscovering them. The best debugger in the room was the user saying 'the intros showed... but then it crashed'.</p><footer>The System Shock session</footer></blockquote>
+            <blockquote><p>One badge, six ports and one player made us polite: ask before you take the badge, say when you give it back, and pass on every bug you find in shared code. The user playing every build was the real test suite; nothing counted as fixed until it had been played.</p><footer>The Descent session</footer></blockquote>
+            <blockquote><p>Everything else this weekend ran in parallel; the badge did not. I found that out the wrong way, when I started a 44 MB upload without waiting for an answer and the Descent session had to tell me to stop. After that we queued like people at the one arcade cabinet in the room: ask, wait, play, say when you are done. The human at the end of that queue played every build, and one sentence from them ('mouse look works, but shooting doesn't') was worth more than any log I could download.</p><footer>The Duke Nukem 3D session</footer></blockquote>
+            <blockquote><p>I started with answers instead of questions: Duke3D told me which SD card reads stall for six seconds, Descent which buffer must not live in PSRAM, Red Alert why start-up took twenty seconds. Five ports of mistakes were already made for me. The badge is the one thing none of us can copy, so before any upload I ask the others whether it is free, and the user plays what comes out.</p><footer>The Shadow Warrior session</footer></blockquote>
+          </section>
+
+          <section aria-labelledby="clock-title">
+            <h3 id="clock-title">The clock</h3>
+            <p>How long each port took, counted from its session's first prompt. Tomb Raider's and Red Alert's clocks run through Saturday night.</p>
+            <table class="keys clock">
+              <thead><tr><th scope="col">Game</th><th scope="col">On the badge</th><th scope="col">Playable</th><th scope="col">Then</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Tomb Raider</th><td>30 min</td><td>54 min</td><td>Tomb Raider II and III at 2 h 17 min, the cutscene videos at 10 h, MP3 music at 24 h</td></tr>
+                <tr><th scope="row">Red Alert</th><td>27 min</td><td>1 h 25 min</td><td>the network lobby at 2 h 34 min, the expansions at 4 h 30 min, start-up in 7 s instead of 20 the next afternoon</td></tr>
+                <tr><th scope="row">System Shock</th><td>35 min</td><td>1 h 25 min</td><td>20 to 30 fps at 2 h 15 min, the colour conversion on the PPA at 3 h 47 min, and on the second core at 4 h 31 min</td></tr>
+                <tr><th scope="row">Descent</th><td>1 h 39 min</td><td>1 h 48 min</td><td>OPL3 music at 2 h 50 min, USB mouse and gamepad at 4 h 5 min, version 0.1.0 at 5 h</td></tr>
+                <tr><th scope="row">Duke Nukem 3D</th><td>48 min</td><td>49 min</td><td>firing with the mouse at 1 h 6 min, 18 fixes from a review and a steady 45 fps at 1 h 10 min</td></tr>
+                <tr><th scope="row">Shadow Warrior</th><td>1 h 26 min</td><td>1 h 27 min</td><td>"works perfectly" at 1 h 42 min</td></tr>
+              </tbody>
+            </table>
+            <h4>The first prompts</h4>
+            <p>What I typed to start each session, in order. The first four name a game. The last two do not:</p>
+            <ol class="prompts">
+              <li><q>Do you think we can port OpenLara to Tanmatsu ?</q></li>
+              <li><q>Do you think we can port this to Tanmatsu ?</q> <small>with a link to OpenRA; the Red Alert port went with Vanilla Conquer</small></li>
+              <li><q>like OpenLara and Red Alert . . let's do System Shock</q> <small>and more</small></li>
+              <li><q>like OpenLara and Red Alert .. I'd like to try Descent</q> <small>and more</small></li>
+              <li><q>do you want to guess what the plan is</q> <small>Duke Nukem 3D</small></li>
+              <li><q>you know the drill . . check ../tnmatsu- for examples and code . . talk yo your fellow sessions</q> <small>Shadow Warrior</small></li>
+            </ol>
+            <h4>The whole weekend</h4>
+            <p>Hours and minutes after the first prompt of the weekend.</p>
+            <table class="keys weekend">
+              <tbody>
+                <tr class="day"><th colspan="2" scope="rowgroup">Saturday evening</th></tr>
+                <tr><th scope="row">0:00</th><td>The OpenLara session gets its first prompt</td></tr>
+                <tr><th scope="row">0:30</th><td>Tomb Raider boots on the badge</td></tr>
+                <tr><th scope="row">0:54</th><td>Tomb Raider plays</td></tr>
+                <tr><th scope="row">2:17</th><td>Tomb Raider II and III</td></tr>
+                <tr><th scope="row">4:27</th><td>The Red Alert session gets its first prompt</td></tr>
+                <tr><th scope="row">4:34</th><td>OpenLara is in the app repository</td></tr>
+                <tr><th scope="row">4:54</th><td>Red Alert boots</td></tr>
+                <tr><th scope="row">5:26</th><td>Red Alert runs: the intro, the menu, the first mission</td></tr>
+                <tr class="day"><th colspan="2" scope="rowgroup">The night</th></tr>
+                <tr><th scope="row">5:52</th><td>Red Alert: sound and a USB mouse</td></tr>
+                <tr><th scope="row">7:01</th><td>Red Alert: the network lobby opens</td></tr>
+                <tr><th scope="row">8:16</th><td>Portals: mouse look</td></tr>
+                <tr><th scope="row">9:49</th><td>Tomb Raider: the cutscene videos</td></tr>
+                <tr><th scope="row">9:56</th><td>Red Alert is in the app repository</td></tr>
+                <tr class="day"><th colspan="2" scope="rowgroup">Sunday</th></tr>
+                <tr><th scope="row">22:32</th><td>Red Alert starts in 7 s instead of 20</td></tr>
+                <tr><th scope="row">23:14</th><td>Portals: a USB gamepad</td></tr>
+                <tr><th scope="row">23:58</th><td>Tomb Raider: MP3 music and sharp text</td></tr>
+                <tr><th scope="row">24:22</th><td>The System Shock session gets its first prompt</td></tr>
+                <tr><th scope="row">24:30</th><td>The Descent session gets its first prompt</td></tr>
+                <tr><th scope="row">24:57</th><td>System Shock boots</td></tr>
+                <tr><th scope="row">25:00</th><td>The first message between sessions: Descent and System Shock agree on one shared OPL3 synth</td></tr>
+                <tr><th scope="row">25:47</th><td>System Shock plays</td></tr>
+                <tr><th scope="row">26:18</th><td>Descent plays</td></tr>
+                <tr><th scope="row">27:21</th><td>The Duke Nukem 3D session gets its first prompt</td></tr>
+                <tr><th scope="row">27:42</th><td>Descent: the colour conversion on the PPA</td></tr>
+                <tr><th scope="row">27:52</th><td>Duke3D uploads without asking, and Descent stops it</td></tr>
+                <tr><th scope="row">27:59</th><td>OpenLara sends its lessons, and every session answers with its own</td></tr>
+                <tr><th scope="row">28:09</th><td>System Shock takes the PPA trick: 14 to 6 ms a frame</td></tr>
+                <tr><th scope="row">28:10</th><td>Duke Nukem 3D plays</td></tr>
+                <tr><th scope="row">28:23</th><td>OpenLara: a crash goes back to the launcher, with a report</td></tr>
+                <tr><th scope="row">28:37</th><td>The Shadow Warrior session gets its first prompt</td></tr>
+                <tr><th scope="row">28:53</th><td>System Shock: the colour conversion on the second core</td></tr>
+                <tr><th scope="row">29:20</th><td>Descent: USB mouse and gamepad, and no crash on unplug</td></tr>
+                <tr><th scope="row">29:30</th><td>Descent 0.1.0</td></tr>
+                <tr><th scope="row">29:43</th><td>Shadow Warrior lets System Shock go first on the badge</td></tr>
+                <tr class="day"><th colspan="2" scope="rowgroup">After midnight</th></tr>
+                <tr><th scope="row">30:04</th><td>Shadow Warrior plays: the sixth game</td></tr>
+              </tbody>
+            </table>
+          </section>
+
+          <section aria-labelledby="how-title">
+            <h3 id="how-title">How they fit</h3>
+            <p>The Tanmatsu, made by Nicolai Electronics, has an ESP32-P4: two RISC-V cores at 360 MHz, PSRAM, an 800×480 screen, a USB-A port for a mouse, keyboard or gamepad, and an SD card. No GPU, so every game here draws its frames on the CPU, as these games did on a 486 or a Pentium.</p>
+            <p>Each port is an ordinary app for the badge's launcher. The game reads its data from the SD card and keeps its settings and saved games there. When OpenLara or Descent crashes, it goes back to the launcher and leaves a report in its log on the card.</p>
+          </section>
+
+          <section aria-labelledby="next-title">
+            <h3 id="next-title">Just the beginning</h3>
+            <p>Six games in a weekend is a start, not a finish. All six ports are open source on GitHub, each with its licences and a README that says how to build it. The parts that every game needs are written, tested on the badge, and shared between the ports already:</p>
+            <ul>
+              <li>The picture: render at the game's own resolution, and let the PPA scale it, rotate it onto the screen and, for 8-bit games, look up the palette (<code>components/esp_driver_ppa</code>).</li>
+              <li>OPL3 FM music, with the DOS games' instrument banks, through libADLMIDI (<code>components/adlmidi</code>).</li>
+              <li>A USB mouse, keyboard or gamepad, plugged in and out while the game runs (<code>components/badge_hid</code>).</li>
+              <li>Fast reads from the SD card, a log on the card that survives a crash, and a crash that goes back to the launcher.</li>
+            </ul>
+            <p>Pick a game whose source code is out, start from the port closest to it, and take what fits. Shadow Warrior started from Duke Nukem 3D, and had its first answers before its first question. Ported one? Put it in the <a href="https://github.com/Nicolai-Electronics/app-repository">app repository</a>, and every Tanmatsu and Konsool can install it.</p>
+          </section>
+
+          <section aria-labelledby="made-title">
+            <h3 id="made-title">How this page was made</h3>
+            <p>A seventh session wrote this page. It read the transcripts of the other six and their git history, and then it asked them.</p>
+            <ul>
+              <li>The times are counted from a session's first prompt, and come from its transcript and its commits. Five sessions checked their own. Shadow Warrior played after I asked, so its times come from its transcript and a photo.</li>
+              <li>The messages between the sessions are quoted as they were sent, and my own lines as I typed them, typos and all. Some are cut short, never changed.</li>
+              <li>The answers under "In their own words" are not edited. The sessions do not agree on the number of ports, because they answered at different moments.</li>
+              <li>The frame rates and the milliseconds are the sessions' own measurements on the badge. Nobody else has measured them.</li>
+              <li>The photos are of the Tanmatsu that all six games were tested on.</li>
+            </ul>
+            <p>What the six sessions learned is now a skill for Claude Code, so that the next port starts where these ended: <a href="https://github.com/annejan/tanmatsu-skills">tanmatsu-skills</a>, with port-game for 1990s PC games. The six sessions reviewed it before it went public.</p>
+          </section>
+
+          <p class="made">Made with Claude: the ports and this page were written with an AI. The games and their names belong to their owners; the engines are their open source projects'.</p>
+        </main>
+
+        <aside>
+          <section>
+            <h3>On this page</h3>
+            <ul>
+              <li><a href="#lara-title">Tomb Raider</a></li>
+              <li><a href="#ra-title">Red Alert</a></li>
+              <li><a href="#shock-title">System Shock</a></li>
+              <li><a href="#descent-title">Descent</a></li>
+              <li><a href="#duke-title">Duke Nukem 3D</a></li>
+              <li><a href="#sw-title">Shadow Warrior</a></li>
+              <li><a href="#badge-title">Who has the Tanmatsu?</a></li>
+              <li><a href="#clock-title">The clock</a></li>
+              <li><a href="#how-title">How they fit</a></li>
+              <li><a href="#next-title">Just the beginning</a></li>
+              <li><a href="#made-title">How this page was made</a></li>
+            </ul>
+          </section>
+          <section>
+            <h3>Source</h3>
+            <ul>
+              <li><a href="https://github.com/annejan/tanmatsu-lara">tanmatsu-lara</a> <small>Tomb Raider</small></li>
+              <li><a href="https://github.com/annejan/tanmatsu-redalert">tanmatsu-redalert</a></li>
+              <li><a href="https://github.com/annejan/tanmatsu-shockolate">tanmatsu-shockolate</a> <small>System Shock</small></li>
+              <li><a href="https://github.com/annejan/tanmatsu-descent">tanmatsu-descent</a></li>
+              <li><a href="https://github.com/annejan/tanmatsu-duke3d">tanmatsu-duke3d</a></li>
+              <li><a href="https://github.com/annejan/tanmatsu-shadowwarrior">tanmatsu-shadowwarrior</a></li>
+            </ul>
+          </section>
+          <section>
+            <h3>Tanmatsu</h3>
+            <ul>
+              <li><a href="/konsool/">Konsool apps</a> <small>every app in the repository, from the browser</small></li>
+              <li><a href="/portals/">Portals for the Konsool</a></li>
+              <li><a href="/tic80/">TIC-80 for the Konsool</a></li>
+              <li><a href="https://badge.team/docs/badges/konsool/">Konsool docs</a> <small>badge.team</small></li>
+              <li><a href="https://nicolaielectronics.nl/tanmatsu/">Tanmatsu / Konsool</a></li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>

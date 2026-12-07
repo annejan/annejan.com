@@ -1,7 +1,7 @@
 // transit.js: a link to one of the Konsool pages goes there in style, from any page.
 //
-//   /konsool/, /tic80/   fly into the icon's screen until it is the window; the page then
-//                        switches on in it (konsool/konsool.js, konsool.css)
+//   /konsool/, /tic80/,  fly into the icon's screen until it is the window; the page then
+//   /retro/              switches on in it (konsool/konsool.js or retro/arrive.js, konsool.css)
 //   /portals/            a blue portal opens at the link and swallows the page, then opens until
 //                        its inside is the window; /portals/ comes out of an orange one
 //   /ai-key/             the Ai key cap pops up and is pressed, the page goes black and a big Ai
@@ -18,6 +18,7 @@
   // Each page's icon (logos/), and the screen in it: left, top, width and height as fractions.
   const TARGETS = {
     '/konsool/': { icon: '/logos/konsool.png', screen: [0.207, 0.148, 0.586, 0.332] },
+    '/retro/': { icon: '/logos/konsool.png', screen: [0.207, 0.148, 0.586, 0.332] },
     '/tic80/': { icon: '/logos/tic80.png', screen: [0.16, 0.26, 0.56, 0.48] },
     '/portals/': { icon: '/logos/portals.png', portal: true },
     '/ai-key/': { icon: '/ai-key/icon.svg', key: true },

@@ -144,3 +144,11 @@ SPDX-License-Identifier = "CC-BY-4.0"
 path = "tic80/demo.webp"
 SPDX-FileCopyrightText = "2026 deFEEST"
 SPDX-License-Identifier = "MIT"
+
+# The retro weekend: photos of a Tanmatsu with the games on its screen, and the share image made
+# of them. The photos are Anne Jan Brouwer's; the games on the screen belong to their owners, so
+# these are not under a free licence.
+[[annotations]]
+path = ["retro/*.webp", "retro/og.jpg"]
+SPDX-FileCopyrightText = "2026 Anne Jan Brouwer"
+SPDX-License-Identifier = "LicenseRef-AllRightsReserved"
