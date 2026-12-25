@@ -32,7 +32,7 @@
         "mainEntityOfPage": "https://annejan.com/retro/",
         "image": "https://annejan.com/retro/og.jpg",
         "datePublished": "2026-12-07",
-        "dateModified": "2026-12-07",
+        "dateModified": "2026-12-25",
         "inLanguage": "en",
         "isAccessibleForFree": true,
         "author": {
@@ -89,7 +89,7 @@
         <main>
           <section>
             <figure class="shot"><img src="/retro/openlara.webp" width="800" height="480" alt="Lara Croft in the snow, on the screen of a Tanmatsu" fetchpriority="high" /><figcaption>Tomb Raider on a Tanmatsu, Saturday night: Lara in the snow.</figcaption></figure>
-            <p class="byline"><time datetime="2026-12-07">7 December 2026</time> · Anne Jan Brouwer</p>
+            <p class="byline"><time datetime="2026-12-07">7 December 2026</time>, updated <time datetime="2026-12-25">25 December 2026</time> · Anne Jan Brouwer</p>
             <p class="lede">One weekend, six PC games from the nineties on a badge. Tomb Raider, Red Alert, System Shock, Descent, Duke Nukem 3D and Shadow Warrior all play on the Tanmatsu. Each runs on the open source version of its engine, and each is drawn in software, because the Tanmatsu's ESP32-P4 has no 3D GPU.</p>
             <p>Six Claude Code sessions did the porting, one for each game, on one laptop. They had one Tanmatsu between them, and one person to play every build: me. The first prompt, on Saturday evening, was a question: <q>Do you think we can port OpenLara to Tanmatsu ?</q> The sixth, on Sunday night, began: <q>you know the drill</q>. Thirty hours after the first prompt, the sixth game played.</p>
             <dl class="numbers">
@@ -100,7 +100,7 @@
               <div><dt>168</dt><dd>messages between the sessions on Sunday night</dd></div>
             </dl>
             <p>How the sessions shared the badge and traded fixes is under <a href="#badge-title">Who has the Tanmatsu?</a> Where the numbers come from is under <a href="#made-title">How this page was made</a>.</p>
-            <p>Tomb Raider and Red Alert are in the app repository. System Shock, Descent, Duke Nukem 3D and Shadow Warrior wait there for review, and so do the updates for the first two. All six are on GitHub, and they also run on the Konsool, which is the same hardware. The apps do not include game data: bring your own copy. Each section below says which files go where on the SD card.</p>
+            <p>All six are in the app repository since 8 December, and on GitHub. They also run on the Konsool, which is the same hardware. The apps do not include game data: bring your own copy. Each section below says which files go where on the SD card.</p>
             <p class="ctas"><a class="cta" href="/konsool/">Konsool apps <span aria-hidden="true">→</span></a> <a class="cta orange" href="/portals/">Portals <span aria-hidden="true">→</span></a> <a class="cta lime" href="/tic80/">TIC-80 <span aria-hidden="true">→</span></a></p>
           </section>
 
@@ -109,7 +109,7 @@
             <figure class="shot"><img src="/retro/openlara-title.webp" width="800" height="480" alt="The Tomb Raider title screen on a Tanmatsu" loading="lazy" /><figcaption>The title screen.</figcaption></figure>
             <p>On <a href="https://github.com/XProger/OpenLara">OpenLara</a>, the open source engine for the classic Tomb Raider games. This is the full engine, not its cut-down Game Boy Advance version. Its software renderer draws at 400×240, and the P4's Pixel Processing Accelerator scales the picture 2× onto the 800×480 screen. The text is drawn in a layer of its own at full resolution, so it stays sharp.</p>
             <p>Tomb Raider 1 plays, with its music and its cutscene videos. Tomb Raider II and III start and play, but OpenLara does not have all their moves and vehicles yet. With more than one game on the card, the app asks which one to start.</p>
-            <p><b>Game data:</b> the files of your own Tomb Raider, from Steam or GOG, in <code>/openlara</code>. <b>Status:</b> version 0.3.1, Tomb Raider 1 playable. A level loads in about half a second instead of one. The app repository has 0.1.0, without the cutscene videos and the MP3 music, until the update to 0.3.1 is reviewed.</p>
+            <p><b>Game data:</b> the files of your own Tomb Raider, from Steam or GOG, in <code>/openlara</code>. <b>Status:</b> version 0.3.1, Tomb Raider 1 playable. A level loads in about half a second instead of one. The app repository has 0.3.1 since 8 December.</p>
             <p class="ctas"><a class="cta" href="/konsool/#com.annejan.openlara">Install OpenLara <span aria-hidden="true">→</span></a> <a class="cta lime" href="https://github.com/annejan/tanmatsu-lara">OpenLara source and game data steps <span aria-hidden="true">→</span></a></p>
           </section>
 
@@ -121,7 +121,7 @@
             </div>
             <p>On <a href="https://github.com/TheAssemblyArmada/Vanilla-Conquer">Vanilla Conquer</a>, the portable version of the source code that Electronic Arts released under the GPL. The menus, the movies, the missions and the sound work. Play it with a USB mouse, or with the arrow keys and the space bars as mouse buttons. It starts in 7 seconds. It runs at 34 frames a second: the PPA turns each 8-bit frame into colour in 6 ms instead of 16 ms on the CPU. The USB mouse can be unplugged while the game runs, and after a crash the badge returns to the launcher.</p>
             <p>Network play is in, but untested. Choose Multiplayer, then Network, and the badge joins Wi-Fi and opens the lobby. The radio stays off until then: it shares a controller with the SD card, and with the radio on, reads from the card can stall.</p>
-            <p><b>Game data:</b> Electronic Arts made Red Alert freeware in 2008, so the freeware CD images work. <code>REDALERT.MIX</code> goes in <code>/redalert</code>, and the <code>MAIN.MIX</code> of each CD in <code>/redalert/allied</code> and <code>/redalert/soviet</code>. <b>Status:</b> version 0.1.3. The app repository has 0.1.2; 0.1.3 waits for review.</p>
+            <p><b>Game data:</b> Electronic Arts made Red Alert freeware in 2008, so the freeware CD images work. <code>REDALERT.MIX</code> goes in <code>/redalert</code>, and the <code>MAIN.MIX</code> of each CD in <code>/redalert/allied</code> and <code>/redalert/soviet</code>. <b>Status:</b> version 0.1.3, in the app repository since 8 December.</p>
             <p class="ctas"><a class="cta" href="/konsool/#com.annejan.redalert">Install Red Alert <span aria-hidden="true">→</span></a> <a class="cta lime" href="https://github.com/annejan/tanmatsu-redalert">Red Alert source <span aria-hidden="true">→</span></a></p>
           </section>
 
@@ -296,12 +296,64 @@
             <ul class="chat">
               <li><q>The Dig was just like I remember from the BigBox I bought in the 90s.</q> <cite>The Dig, on the badge</cite></li>
             </ul>
-            <p><b>Game data:</b> each game in its own folder in <code>/scummvm</code>. <b>Status:</b> version 0.2.0, waiting for review in the app repository.</p>
+            <p><b>Game data:</b> each game in its own folder in <code>/scummvm</code>. <b>Status:</b> in the app repository since 8 December; version 0.7.2 on 25 December.</p>
             <p class="ctas"><a class="cta lime" href="https://github.com/annejan/tanmatsu-scummvm">ScummVM source <span aria-hidden="true">→</span></a></p>
             <h4 id="supaplex-title">Supaplex</h4>
             <p>On <a href="https://github.com/sergiou87/open-supaplex">OpenSupaplex</a>, which runs unchanged: about 1,700 lines of platform layer replace its SDL code. The session began on Monday at 13:20 with a question about Worms: <q>which worms would fit tanmatsu best . . works or works armagedon (or some other worms)</q>. Six minutes later it was Supaplex, and 36 minutes after that it played on the badge: <q>it works great !! sounds great . . plays well .. everything happy</q>.</p>
-            <p><b>Game data:</b> none to copy. Supaplex is freeware, so its data comes with the app. <b>Status:</b> version 0.2.0, 35 to 47 frames a second in the levels, waiting for review in the app repository.</p>
+            <p><b>Game data:</b> none to copy. Supaplex is freeware, so its data comes with the app. <b>Status:</b> version 0.2.0, 35 to 47 frames a second in the levels, in the app repository since 8 December.</p>
             <p class="ctas"><a class="cta lime" href="https://github.com/annejan/tanmatsu-supaplex">Supaplex source <span aria-hidden="true">→</span></a></p>
+          </section>
+
+          <section aria-labelledby="month-title">
+            <h3 id="month-title">The weekend became a month</h3>
+            <p>The weekend did not stop. Between 8 and 25 December, 29 more games and emulators and 5 demos went into the Tanmatsu app repository, by pull requests from my account. The dates below are the days on which the first version was merged, in Dutch time.</p>
+            <p><b>Games and emulators added after the weekend</b></p>
+            <table class="keys month" aria-label="Games and emulators added after the weekend">
+              <thead><tr><th scope="col">Game</th><th scope="col">Merged</th><th scope="col">First version</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Quake</th><td><time datetime="2026-12-08">8 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/252" aria-label="Version 0.1.0, pull request 252">0.1.0 (#252)</a></td></tr>
+                <tr><th scope="row">Super Nintendo</th><td><time datetime="2026-12-08">8 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/256" aria-label="Version 0.2.0, pull request 256">0.2.0 (#256)</a></td></tr>
+                <tr><th scope="row">Amiga emulator</th><td><time datetime="2026-12-10">10 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/258" aria-label="Version 0.7.0, pull request 258">0.7.0 (#258)</a></td></tr>
+                <tr><th scope="row">Diablo</th><td><time datetime="2026-12-10">10 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/259" aria-label="Version 0.1.0, pull request 259">0.1.0 (#259)</a></td></tr>
+                <tr><th scope="row">OpenXcom</th><td><time datetime="2026-12-10">10 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/260" aria-label="Version 0.2.0, pull request 260">0.2.0 (#260)</a></td></tr>
+                <tr><th scope="row">Fallout and Fallout 2</th><td><time datetime="2026-12-10">10 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/261" aria-label="Version 0.1.1, pull request 261">0.1.1 (#261)</a></td></tr>
+                <tr><th scope="row">Frotz</th><td><time datetime="2026-12-10">10 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/263" aria-label="Version 0.2.0, pull request 263">0.2.0 (#263)</a></td></tr>
+                <tr><th scope="row">Commander Keen</th><td><time datetime="2026-12-10">10 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/271" aria-label="Version 0.1.0, pull request 271">0.1.0 (#271)</a></td></tr>
+                <tr><th scope="row">Carmageddon</th><td><time datetime="2026-12-12">12 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/291" aria-label="Version 0.1.0, pull request 291">0.1.0 (#291)</a></td></tr>
+                <tr><th scope="row">DOSBox</th><td><time datetime="2026-12-13">13 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/295" aria-label="Version 0.2.0, pull request 295">0.2.0 (#295)</a></td></tr>
+                <tr><th scope="row">Quake II</th><td><time datetime="2026-12-14">14 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/308" aria-label="Version 0.1.0, pull request 308">0.1.0 (#308)</a></td></tr>
+                <tr><th scope="row">Half-Life</th><td><time datetime="2026-12-15">15 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/312" aria-label="Version 0.1.0, pull request 312">0.1.0 (#312)</a></td></tr>
+                <tr><th scope="row">Theme Hospital</th><td><time datetime="2026-12-15">15 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/314" aria-label="Version 0.1.0, pull request 314">0.1.0 (#314)</a></td></tr>
+                <tr><th scope="row">Doom</th><td><time datetime="2026-12-17">17 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/319" aria-label="Version 0.1.0, pull request 319">0.1.0 (#319)</a></td></tr>
+                <tr><th scope="row">OpenDUNE</th><td><time datetime="2026-12-17">17 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/322" aria-label="Version 0.1.2, pull request 322">0.1.2 (#322)</a></td></tr>
+                <tr><th scope="row">GTA III (OpenRW)</th><td><time datetime="2026-12-19">19 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/327" aria-label="Version 0.1.0, pull request 327">0.1.0 (#327)</a></td></tr>
+                <tr><th scope="row">Unreal</th><td><time datetime="2026-12-19">19 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/324" aria-label="Version 0.2.0, pull request 324">0.2.0 (#324)</a></td></tr>
+                <tr><th scope="row">Quake III Arena</th><td><time datetime="2026-12-19">19 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/329" aria-label="Version 0.1.0, pull request 329">0.1.0 (#329)</a></td></tr>
+                <tr><th scope="row">The Ur-Quan Masters</th><td><time datetime="2026-12-19">19 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/331" aria-label="Version 0.1.0, pull request 331">0.1.0 (#331)</a></td></tr>
+                <tr><th scope="row">wipEout</th><td><time datetime="2026-12-19">19 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/332" aria-label="Version 0.1.0, pull request 332">0.1.0 (#332)</a></td></tr>
+                <tr><th scope="row">Master of Orion</th><td><time datetime="2026-12-23">23 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/344" aria-label="Version 0.1.0, pull request 344">0.1.0 (#344)</a></td></tr>
+                <tr><th scope="row">Caesar III</th><td><time datetime="2026-12-23">23 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/345" aria-label="Version 0.1.0, pull request 345">0.1.0 (#345)</a></td></tr>
+                <tr><th scope="row">Heroes of Might and Magic II</th><td><time datetime="2026-12-23">23 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/346" aria-label="Version 0.1.0, pull request 346">0.1.0 (#346)</a></td></tr>
+                <tr><th scope="row">Total Annihilation</th><td><time datetime="2026-12-24">24 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/352" aria-label="Version 0.1.0, pull request 352">0.1.0 (#352)</a></td></tr>
+                <tr><th scope="row">Dark Forces</th><td><time datetime="2026-12-24">24 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/356" aria-label="Version 0.1.0, pull request 356">0.1.0 (#356)</a></td></tr>
+                <tr><th scope="row">Prince of Persia</th><td><time datetime="2026-12-24">24 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/357" aria-label="Version 0.1.0, pull request 357">0.1.0 (#357)</a></td></tr>
+                <tr><th scope="row">Blood</th><td><time datetime="2026-12-24">24 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/358" aria-label="Version 0.1.0, pull request 358">0.1.0 (#358)</a></td></tr>
+                <tr><th scope="row">Total Annihilation Kingdoms</th><td><time datetime="2026-12-25">25 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/359" aria-label="Version 0.1.0, pull request 359">0.1.0 (#359)</a></td></tr>
+                <tr><th scope="row">Jedi Knight</th><td><time datetime="2026-12-25">25 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/360" aria-label="Version 0.1.0, pull request 360">0.1.0 (#360)</a></td></tr>
+              </tbody>
+            </table>
+            <p><b>Demos made for the badge</b></p>
+            <table class="keys month" aria-label="Demos made for the badge">
+              <thead><tr><th scope="col">Demo</th><th scope="col">Merged</th><th scope="col">First version</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">NURD AND NEW 2026</th><td><time datetime="2026-12-20">20 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/333" aria-label="Version 2.2.0, pull request 333">2.2.0 (#333)</a></td></tr>
+                <tr><th scope="row">Fold and Shatter</th><td><time datetime="2026-12-22">22 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/338" aria-label="Version 1.0.0, pull request 338">1.0.0 (#338)</a></td></tr>
+                <tr><th scope="row">First Light</th><td><time datetime="2026-12-23">23 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/348" aria-label="Version 1.0.0, pull request 348">1.0.0 (#348)</a></td></tr>
+                <tr><th scope="row">Ink</th><td><time datetime="2026-12-23">23 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/349" aria-label="Version 1.0.0, pull request 349">1.0.0 (#349)</a></td></tr>
+                <tr><th scope="row">Decay</th><td><time datetime="2026-12-24">24 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/355" aria-label="Version 1.0.0, pull request 355">1.0.0 (#355)</a></td></tr>
+              </tbody>
+            </table>
+            <p>The demos are new work, not ports. Many of the apps had more versions after the first one; the table has only the first.</p>
           </section>
 
           <section aria-labelledby="next-title">
@@ -325,6 +377,7 @@
               <li>The answers under "In their own words" are not edited. The sessions do not agree on the number of ports, because they answered at different moments.</li>
               <li>The frame rates and the milliseconds are the sessions' own measurements on the badge. Nobody else has measured them.</li>
               <li>The photos are of the Tanmatsu that all six games were tested on.</li>
+              <li>The section "The weekend became a month" was added on 25 December by the session that keeps the skill. Its names, versions and dates come from the merged pull requests in the app repository, read on that day. It says nothing about how well each one plays.</li>
             </ul>
             <p>What the six sessions learned is now a skill for Claude Code, so that the next port starts where these ended: <a href="https://github.com/annejan/tanmatsu-skills">tanmatsu-skills</a>, with port-game for 1990s PC games. The six sessions reviewed it before it went public.</p>
           </section>
@@ -346,6 +399,7 @@
               <li><a href="#clock-title">The clock</a></li>
               <li><a href="#how-title">How they fit</a></li>
               <li><a href="#after-title">After the weekend</a></li>
+              <li><a href="#month-title">The weekend became a month</a></li>
               <li><a href="#next-title">Just the beginning</a></li>
               <li><a href="#made-title">How this page was made</a></li>
             </ul>

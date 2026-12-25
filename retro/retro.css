@@ -26,3 +26,7 @@
 .prompts q { quotes: none; color: var(--fg); }
 .prompts small { color: var(--muted); }
 @media (max-width: 699px) { .clock th, .clock td { white-space: normal; padding-right: 8px; font-size: 13px; } }
+.month { width: 100%; table-layout: auto; }
+.month thead th { color: var(--muted); font-weight: normal; font-size: 12px; }
+.month th, .month td { overflow-wrap: anywhere; }
+@media (max-width: 699px) { .month th, .month td { white-space: normal; padding-right: 8px; font-size: 13px; } }
