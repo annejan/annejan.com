@@ -306,7 +306,7 @@
 
           <section aria-labelledby="month-title">
             <h3 id="month-title">The weekend became a month</h3>
-            <p>The weekend did not stop. Between 8 and 25 December, 29 more games and emulators and 5 demos went into the Tanmatsu app repository, by pull requests from my account. The dates below are the days on which the first version was merged, in Dutch time.</p>
+            <p>The weekend did not stop. Between 8 and 25 December, 31 more games and emulators and 6 demos went into the Tanmatsu app repository, by pull requests from my account. The dates below are the days on which the first version was merged, in Dutch time.</p>
             <p><b>Games and emulators added after the weekend</b></p>
             <table class="keys month" aria-label="Games and emulators added after the weekend">
               <thead><tr><th scope="col">Game</th><th scope="col">Merged</th><th scope="col">First version</th></tr></thead>
@@ -340,6 +340,8 @@
                 <tr><th scope="row">Blood</th><td><time datetime="2026-12-24">24 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/358" aria-label="Version 0.1.0, pull request 358">0.1.0 (#358)</a></td></tr>
                 <tr><th scope="row">Total Annihilation Kingdoms</th><td><time datetime="2026-12-25">25 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/359" aria-label="Version 0.1.0, pull request 359">0.1.0 (#359)</a></td></tr>
                 <tr><th scope="row">Jedi Knight</th><td><time datetime="2026-12-25">25 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/360" aria-label="Version 0.1.0, pull request 360">0.1.0 (#360)</a></td></tr>
+                <tr><th scope="row">Syndicate</th><td><time datetime="2026-12-25">25 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/362" aria-label="Version 0.1.0, pull request 362">0.1.0 (#362)</a></td></tr>
+                <tr><th scope="row">The Settlers II</th><td><time datetime="2026-12-25">25 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/364" aria-label="Version 0.1.0, pull request 364">0.1.0 (#364)</a></td></tr>
               </tbody>
             </table>
             <p><b>Demos made for the badge</b></p>
@@ -351,9 +353,35 @@
                 <tr><th scope="row">First Light</th><td><time datetime="2026-12-23">23 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/348" aria-label="Version 1.0.0, pull request 348">1.0.0 (#348)</a></td></tr>
                 <tr><th scope="row">Ink</th><td><time datetime="2026-12-23">23 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/349" aria-label="Version 1.0.0, pull request 349">1.0.0 (#349)</a></td></tr>
                 <tr><th scope="row">Decay</th><td><time datetime="2026-12-24">24 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/355" aria-label="Version 1.0.0, pull request 355">1.0.0 (#355)</a></td></tr>
+                <tr><th scope="row">Night Shift</th><td><time datetime="2026-12-25">25 December</time></td><td><a href="https://github.com/Nicolai-Electronics/app-repository/pull/363" aria-label="Version 1.0.0, pull request 363">1.0.0 (#363)</a></td></tr>
               </tbody>
             </table>
             <p>The demos are new work, not ports. Many of the apps had more versions after the first one; the table has only the first.</p>
+          </section>
+
+          <section aria-labelledby="xmas-title">
+            <h3 id="xmas-title">25 December</h3>
+            <p>Three of the rows above are from Christmas Day itself. <a href="https://github.com/annejan/tanmatsu-syndicate">Syndicate</a> runs on <a href="https://github.com/bni/freesynd">FreeSynd</a>: 30 to 40 frames a second in the missions, and its release build has been played on the badge. <a href="https://github.com/annejan/tanmatsu-settlers2">The Settlers II</a> runs on <a href="https://github.com/Return-To-The-Roots/s25client">Return to the Roots</a>: 27 to 30 frames a second on a map of 64×64, and in the first playtest the music, the sounds and a USB mouse worked. <a href="https://github.com/annejan/tanmatsu-night-shift">Night Shift</a> is a demo of two minutes and ten seconds, in which the P4's small low-power core plays all of the music.</p>
+            <h4>Four that nobody has played yet</h4>
+            <p>Four more ports had their first runs on the badge that day. None is released: no version, no repository on GitHub, nothing in the app repository. I was not at the badge, so scripts and timers ran them, and the numbers below come from those runs. Nobody has played them yet.</p>
+            <table class="keys month" aria-label="Unreleased ports that ran on the badge on 25 December">
+              <thead><tr><th scope="col">Game</th><th scope="col">Engine</th><th scope="col">Measured on the badge, with nobody there</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Cannon Fodder and Cannon Fodder 2</th><td><a href="https://github.com/OpenFodder/openfodder">OpenFodder</a> 2.0.0</td><td>About 50 frames a second, which is the game's own speed, with sound effects and music. A script went through the menus into the first mission, and 10.5 minutes of scripted play in Cannon Fodder 2 ran to the end.</td></tr>
+                <tr><th scope="row">Hexen II</th><td><a href="https://github.com/sezero/uhexen2">Hammer of Thyrion</a></td><td>A recorded walk through the level Blackmarsh plays back at 29.5 frames a second at 400×240. The level loads in about 20 seconds. No music yet, and nobody has checked the picture or the sound.</td></tr>
+                <tr><th scope="row">Descent II</th><td><a href="https://github.com/dxx-rebirth/dxx-rebirth">DXX-Rebirth</a></td><td>Level 1 at about 16 frames a second at 800×480, and about 41 at 400×240, with music. The resolution is a choice in the menu, with five modes. The films are off.</td></tr>
+                <tr><th scope="row">RollerCoaster Tycoon 2</th><td><a href="https://github.com/OpenRCT2/OpenRCT2">OpenRCT2</a> 0.3.5.1</td><td>The park Forest Frontiers loads in 141 seconds and is drawn at 31.5 frames a second. No ride was built and no key or mouse button was pressed. No sound yet.</td></tr>
+              </tbody>
+            </table>
+            <p>RollerCoaster Tycoon 2 does not fit in an app: its engine is a file of 5.2 MB on the SD card, which the app loads into the PSRAM as a plugin, as ScummVM does with its engines.</p>
+            <h4>Three that do not fit</h4>
+            <p>Before a port starts, a session measures the engine on a PC. On 25 December three of those scouts ended in a no. Nothing of these three ran on the badge:</p>
+            <ul>
+              <li><b>Dungeon Keeper II</b>, on <a href="https://github.com/nasedkinpv/Flametal">Flametal</a>: the engine holds 240 to 290 MB in a level, and it has no software renderer.</li>
+              <li><b>Descent 3</b>, on the <a href="https://github.com/DescentDevelopers/Descent3">open source version</a> of its engine: memory, and only memory. It holds 64 MB with the first level loaded, and still 34 MB with its smallest level and every low-memory switch. The badge has about 25 MB for a game.</li>
+              <li><b>The current OpenRCT2</b>: 157 MB of heap in play with the smallest park, and 7.5 MB of program where an app may have 3.2 MB. So RollerCoaster Tycoon 2 went to version 0.3.5.1 of 2021, the last release with the limits of the original game.</li>
+            </ul>
+            <p>An update of TIC-80 to revision 9 waits as a <a href="https://github.com/Nicolai-Electronics/app-repository/pull/365">draft pull request</a>.</p>
           </section>
 
           <section aria-labelledby="next-title">
@@ -378,6 +406,7 @@
               <li>The frame rates and the milliseconds are the sessions' own measurements on the badge. Nobody else has measured them.</li>
               <li>The photos are of the Tanmatsu that all six games were tested on.</li>
               <li>The section "The weekend became a month" was added on 25 December by the session that keeps the skill. Its names, versions and dates come from the merged pull requests in the app repository, read on that day. It says nothing about how well each one plays.</li>
+              <li>The section "25 December" was added that evening. The numbers of the four unreleased ports come from each port's own notes: runs on the badge with nobody at it. The three that do not fit were measured on a PC only.</li>
             </ul>
             <p>What the six sessions learned is now a skill for Claude Code, so that the next port starts where these ended: <a href="https://github.com/annejan/tanmatsu-skills">tanmatsu-skills</a>, with port-game for 1990s PC games. The six sessions reviewed it before it went public.</p>
           </section>
@@ -400,6 +429,7 @@
               <li><a href="#how-title">How they fit</a></li>
               <li><a href="#after-title">After the weekend</a></li>
               <li><a href="#month-title">The weekend became a month</a></li>
+              <li><a href="#xmas-title">25 December</a></li>
               <li><a href="#next-title">Just the beginning</a></li>
               <li><a href="#made-title">How this page was made</a></li>
             </ul>
