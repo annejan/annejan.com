@@ -118,14 +118,17 @@
       b.disabled = busy || !('usb' in navigator);
       b.addEventListener('click', () => act(card, e, fn));
       box.append(b);
+      return b;
     };
     const where = have ? have.base.split('/')[1] : null;
     if (!have) {
       if (p.int) add('Install', 'install', (bl, step) => install(bl, e, 'int', step));
       if (p.sd) add('Install on SD card', p.int ? 'alt' : 'install', (bl, step) => install(bl, e, 'sd', step));
     } else {
-      if (isNewer(e)) add(`Go back to ${e.project.version}`, 'alt', (bl, step) => install(bl, e, where, step));
-      else add(hasUpdate(e) ? `Update to ${e.project.version}` : 'Install again', hasUpdate(e) ? 'install' : 'alt', (bl, step) => install(bl, e, where, step));
+      // Short labels, so three buttons fit in a card; the line above them says which versions.
+      if (isNewer(e)) add('Go back', 'alt', (bl, step) => install(bl, e, where, step)).title = `Go back to ${e.project.version}`;
+      else if (hasUpdate(e)) add('Update', 'install', (bl, step) => install(bl, e, where, step)).title = `Update to ${e.project.version}`;
+      else add('Reinstall', 'alt', (bl, step) => install(bl, e, where, step));
       if (state && Konsool.canStart(e, state)) add('Start', 'start', async (bl) => {
         await Konsool.start(bl, e, state);
         return `${e.project.name} is starting on your Konsool.`;
@@ -139,8 +142,8 @@
     const badge = card.querySelector('.badge');
     badge.hidden = !have;
     if (have) {
-      badge.textContent = isNewer(e) ? `${have.version} on your Konsool: newer than the repository`
-        : hasUpdate(e) ? `${have.version} installed: update` : `installed${where === 'sd' ? ' on SD' : ''}`;
+      badge.textContent = isNewer(e) ? `${have.version} on your Konsool, newer than the repository's ${e.project.version}`
+        : hasUpdate(e) ? `${have.version} installed, ${e.project.version} available` : `installed${where === 'sd' ? ' on SD' : ''}`;
       badge.className = 'badge' + (isNewer(e) ? ' newer' : hasUpdate(e) ? ' update' : '');
     }
   }
