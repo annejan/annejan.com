@@ -93,16 +93,43 @@
   let listed = null;
   async function list() {
     if (!listed) {
-      await dataUrl('', '');   // the data folder, for the icons
+      // The data folder (for the icons) and both lists at once: none waits for another.
       // The Konsool and the Tanmatsu are the same hardware: apps for either one run on it.
-      const lists = await Promise.all(TARGETS.map(async (t) =>
-        (await get(`${REPO}/v1/projects?device=${t}`, 'the app repository')).json()));
+      const [, ...lists] = await Promise.all([dataUrl('', ''), ...TARGETS.map(async (t) =>
+        (await get(`${REPO}/v1/projects?device=${t}`, 'the app repository')).json())]);
       const all = [...new Map(lists.flat().map((e) => [e.slug, e])).values()];
       listed = all.map((e) => ({ slug: e.slug, project: e.project, app: appFor(e.project) }))
         .filter((e) => e.app)
         .sort((a, b) => (a.project.name || a.slug).localeCompare(b.project.name || b.slug));
     }
     return listed;
+  }
+
+  // An app's README.md, if it has one: its address, or null. Asked once per app; an app without
+  // one is remembered for the session, so it is not asked again. The repository sends its 404s
+  // without CORS headers, so to the browser a missing README is a failed fetch, not a 404: once
+  // the repository has answered (dataUrl), a failed fetch counts as no README too.
+  const readmes = new Map();
+  const NO_README = 'konsool.noreadme';
+  function noReadme() {
+    try { return new Set(JSON.parse(sessionStorage.getItem(NO_README) || '[]')); } catch (_) { return new Set(); }
+  }
+  function readme(slug) {
+    if (!readmes.has(slug)) {
+      readmes.set(slug, (async () => {
+        if (noReadme().has(slug)) return null;
+        const url = await dataUrl(slug, 'README.md');
+        const r = await fetch(url, { method: 'HEAD', cache: 'no-cache' }).catch(() => null);
+        if (r && r.ok) return url;
+        if (!r || r.status === 404) {
+          const no = noReadme();
+          no.add(slug);
+          try { sessionStorage.setItem(NO_README, JSON.stringify([...no])); } catch (_) { /* private mode */ }
+        }
+        return null;
+      })().catch((e) => { readmes.delete(slug); throw e; }));   // the repository did not answer: ask again next time
+    }
+    return readmes.get(slug);
   }
 
   // One app, fresh, with the bytes of its metadata.
@@ -262,9 +289,10 @@
   }
 
   // Compare two versions number by number ("0.12.10" > "0.12.9"): <0, 0 or >0. Text after the
-  // numbers ("-rc1") only breaks a tie, and then sorts before none.
+  // numbers ("-rc1") only breaks a tie, and then sorts before none. A leading "v", or an "r"
+  // before a number (a revision, "r10" > "r2"), is not part of it.
   function compare(a, b) {
-    const parts = (v) => String(v || '').trim().replace(/^v/i, '').split(/[.+-]/);
+    const parts = (v) => String(v || '').trim().replace(/^(v|r(?=\d))/i, '').split(/[.+-]/);
     const pa = parts(a), pb = parts(b);
     for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
       const x = pa[i], y = pb[i];
@@ -313,5 +341,5 @@
     box.setAttribute('aria-valuenow', String(Math.round(100 * f)));
   }
 
-  globalThis.Konsool = { REPO, hold, progress, compare, sizes, updated: () => updated, list, project, appFor, places, baseFor, iconUrl, dataUrl, connect, scan, install, uninstall, canStart, start, hasInterpreter, explain };
+  globalThis.Konsool = { REPO, hold, progress, compare, sizes, updated: () => updated, list, project, appFor, places, baseFor, iconUrl, dataUrl, readme, connect, scan, install, uninstall, canStart, start, hasInterpreter, explain };
 })();

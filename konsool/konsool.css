@@ -96,14 +96,24 @@ aside li:has(> small) > a:hover, aside li:has(> small) > a:focus-visible { text-
 .made { margin-top: 40px; color: var(--muted); font-size: 12px; font-style: italic; }
 
 /* The store: /konsool/ */
+/* The header's subtitle is a <p> (it is no heading), dressed as style.css's h2. */
+.page > header .sub { margin: 6px 0 0; color: var(--muted); font-size: 14px; font-weight: bold; letter-spacing: 5px; text-transform: uppercase; }
 .store { margin-top: 40px; }
+/* Its section headings (Your Konsool, Apps) look like the site's h3s. */
+.store h2 { margin: 0 0 16px; color: var(--cyan); font-size: 11px; letter-spacing: 4px; }
+.filters h2 { margin: 0; }
 .store > .konsool p { margin: 0 0 12px; }
-.filters { display: grid; gap: 12px; margin: 32px 0 24px; }
+/* The same border as the cards below it, so the page has one kind of box. */
+.store > .konsool { border-color: #666; }
+.filters { display: grid; gap: 12px; margin: 32px 0 0; }
+/* A row of chips that scrolls sideways (on a phone) must not widen the grid. */
+.filters > * { min-width: 0; }
+.filters > .cards { margin-top: 12px; }
 .filters input {
   width: 100%;
   min-height: 40px;
   padding: 8px 12px;
-  border: 1px solid var(--rule);
+  border: 1px solid #666;   /* 3.66:1 on the black: the field can be seen (WCAG 1.4.11) */
   background: #0a0a0a;
   color: var(--fg);
   font: 14px "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -120,17 +130,27 @@ aside li:has(> small) > a:hover, aside li:has(> small) > a:focus-visible { text-
   letter-spacing: 2px;
 }
 .chips button[aria-pressed="true"] { border-color: var(--cyan); color: var(--cyan); }
+.chips button[hidden] { display: none; }
+/* "N more in other categories", and the button that shows them. */
+#none { align-items: center; }
+#none span { color: var(--text); font-size: 12px; }
 .chips button:hover, .chips button:focus-visible { background: var(--cyan); border-color: var(--cyan); color: var(--bg); }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
 /* A card: icon and text side by side; the buttons, bar and status line across the whole card
    at the bottom, so two buttons fit next to each other. */
-.card { display: grid; grid-template-columns: 64px minmax(0, 1fr); grid-template-rows: 1fr auto; column-gap: 16px; padding: 16px; border: 1px solid var(--rule); }
+.card { display: grid; grid-template-columns: 64px minmax(0, 1fr); grid-template-rows: 1fr auto; column-gap: 16px; padding: 16px; border: 1px solid #666; }
 .card[hidden] { display: none; }
 .card .icon { grid-column: 1; grid-row: 1; width: 64px; height: 64px; image-rendering: pixelated; }
 .card .body { grid-column: 2; grid-row: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .card > .actions, .card > .progress, .card > .line { grid-column: 1 / -1; }
-.card .name { margin: 0; color: var(--fg); font-size: 14px; }
+.card .name { margin: 0; color: var(--fg); font-size: 14px; letter-spacing: normal; text-transform: none; }
 .card .facts { margin: 0; color: var(--muted); font-size: 12px; }
+/* The facts' parts (store.js): a dot before every one but the first, held to the part after it
+   by a no-break space; a short part (a version, "SD card only") does not break inside. */
+.card .facts .part + .part::before { content: " \00b7\00a0"; }
+.card .facts .part.short { white-space: nowrap; }
+/* "needs your files": not a class "tag", style.css has one for the front page. */
+.card .facts .own { color: var(--bronze); }
 .card .about { margin: 0; overflow-wrap: anywhere; }
 /* Three lines of the description; More shows all of it. */
 .card .about { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
@@ -144,11 +164,13 @@ aside li:has(> small) > a:hover, aside li:has(> small) > a:focus-visible { text-
   color: var(--text);
   font: inherit;
   text-decoration: underline;
-  text-decoration-color: var(--rule);
+  text-decoration-color: var(--muted);
   text-underline-offset: 2px;
   text-align: left;
   cursor: pointer;
 }
+/* The author: one line, whatever the card's width. */
+.card .find.author { display: inline-block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: bottom; }
 .card .find:hover, .card .find:focus-visible { color: var(--fg); text-decoration-color: currentColor; }
 .card .more summary { color: var(--muted); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; }
 .card .more summary:hover, .card .more summary:focus-visible { color: var(--fg); }
@@ -160,12 +182,31 @@ aside li:has(> small) > a:hover, aside li:has(> small) > a:focus-visible { text-
 .card .badge { margin: 0; color: var(--lime); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
 .card .badge.update { color: var(--cyan); }
 .card .badge.newer { color: #ff8a1c; }
+/* New or updated since the previous visit (no badge connected, or not on it). */
+.card .badge.fresh { color: var(--fg); }
 .card .actions { gap: 8px; padding-top: 12px; }
 .card .actions button { min-height: 32px; padding: 6px 8px; font-size: 11px; letter-spacing: 1.5px; }
 .card .progress { margin-top: 4px; }
 .card .line { margin: 0; min-height: 1.5em; font-size: 12px; overflow-wrap: anywhere; }
 .card .line.ok { color: var(--lime); }
 .card .line.error { color: #ff8a80; }
+.card .line.warn { color: #ff8a1c; }
+/* Two presses to remove: the second one is the real one. */
+.app .actions button.remove[data-sure] { border-color: #ff8a80; color: #ff8a80; }
+/* With focus (the keyboard is about to press it again) or hover it is filled: dark text on it. */
+.app .actions button.remove[data-sure]:hover, .app .actions button.remove[data-sure]:focus-visible { color: var(--bg); }
+
+/* A phone: the search box stays at the top all the way down the list (the cards are in its
+   section), and the chips go in rows that scroll sideways instead of five rows high. */
+@media (max-width: 599px) {
+  /* What gets focus is scrolled to below the sticky search box (40 px and its 8 px edge), not
+     under it (WCAG 2.4.11). Only on the store: the other pages load this file too. */
+  html:has(.filters #search) { scroll-padding-top: 56px; }
+  .filters #search { position: sticky; top: 0; z-index: 2; box-shadow: 0 0 0 8px var(--bg); }
+  .filters .chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
+  .filters .chips button { flex: none; white-space: nowrap; }
+  #none { flex-wrap: wrap; overflow: visible; }
+}
 
 /* Arriving through the Konsool's screen from the front page: it switches on, as an old screen
    does, a bright line opening up (store.js sets the class). */
@@ -260,3 +301,25 @@ a.cta.lime:hover, a.cta.lime:focus-visible { background: var(--lime); color: var
 a.cta.orange:hover, a.cta.orange:focus-visible { background: #ff8a1c; color: var(--bg); }
 a.cta:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { a.cta { transition: none; } }
+
+/* /konsool/'s list of every app, in its HTML until store.js draws the cards (build-pages.py). */
+.cards > .fallback { grid-column: 1 / -1; margin: 0; padding: 0; list-style: none; columns: 2 280px; column-gap: 24px; }
+.cards > .fallback li { margin-bottom: 4px; break-inside: avoid; }
+.cards > .fallback a { color: var(--fg); }
+.cards > .fallback span { color: var(--muted); font-size: 12px; }
+/* "Loading…" above it, or why the cards could not be drawn: the list stays under it. */
+.cards > p { grid-column: 1 / -1; margin: 0; }
+.cards > p.error { color: #ff8a80; }
+
+/* /konsool/app/<slug>/: one app's own page (build-pages.py), its card without buttons. */
+.page > header .sub a { color: inherit; }
+.page > header .sub a:hover, .page > header .sub a:focus-visible { color: var(--fg); }
+.store.one .card { grid-template-rows: auto; max-width: 720px; }
+.store.one .card .about { display: block; font-size: 15px; line-height: 1.6; color: var(--fg); }
+.store.one .card .facts a { color: var(--text); text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 2px; }
+a.cta.alt { border-color: #666; color: var(--text); }
+a.cta.alt:hover, a.cta.alt:focus-visible { background: var(--text); border-color: var(--text); color: var(--bg); }
+.about-app { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; max-width: 720px; margin: 32px 0 0; font-size: 13px; }
+.about-app dt { color: var(--muted); }
+.about-app dd { margin: 0; overflow-wrap: anywhere; }
+.about-app a, .store.one .made a { text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 2px; }

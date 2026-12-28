@@ -14,12 +14,1020 @@
     <meta property="og:site_name" content="Anne Jan Brouwer" />
     <meta property="og:title" content="Konsool apps" />
     <meta property="og:description" content="The Konsool's app store, in the browser: install apps on your badge over USB." />
-    <meta property="og:image" content="https://annejan.com/og.png" />
+    <meta property="og:image" content="https://annejan.com/konsool/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="AJB monogram with the name Anne Jan Brouwer" />
+    <meta property="og:image:alt" content="A grid of app icons from the Konsool's app repository, over the words Konsool apps" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://annejan.com/konsool/og.png" />
+    <meta name="twitter:image:alt" content="A grid of app icons from the Konsool's app repository, over the words Konsool apps" />
     <meta name="fediverse:creator" content="@annejan@mastodon.social" />
+    <link rel="preconnect" href="https://apps.tanmatsu.cloud" />
+    <link rel="preconnect" href="https://apps.tanmatsu.cloud" crossorigin />
+    <!-- The store and its apps, for search engines: written by konsool/build-pages.py. -->
+    <!-- konsool-ld:begin -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Konsool apps",
+        "url": "https://annejan.com/konsool/",
+        "description": "Every app in the Konsool's (Tanmatsu's) app repository, to install, update or remove from the browser, over USB.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Chrome, Edge (WebUSB)",
+        "browserRequirements": "WebUSB",
+        "image": "https://annejan.com/konsool/og.png",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        },
+        "author": {
+          "@type": "Person",
+          "@id": "https://annejan.com/#person",
+          "name": "Anne Jan Brouwer",
+          "url": "https://annejan.com/"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Apps for the Konsool",
+        "numberOfItems": 161,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://annejan.com/konsool/app/com.annejan.abuse/",
+            "name": "Abuse"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://annejan.com/konsool/app/com.github.siviqt.adsb/",
+            "name": "ADS-B Radar"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://annejan.com/konsool/app/at.cavac.ayb/",
+            "name": "All Your Base"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "url": "https://annejan.com/konsool/app/com.annejan.amiga/",
+            "name": "Amiga emulator"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "url": "https://annejan.com/konsool/app/com.github.sebastius.badgeflasher/",
+            "name": "Badge Flasher"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "url": "https://annejan.com/konsool/app/at.cavac.ballz/",
+            "name": "Ballz GL"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "url": "https://annejan.com/konsool/app/nl.nicolaielectronics.catprinter/",
+            "name": "BLE cat printer"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "url": "https://annejan.com/konsool/app/at.cavac.blinkensisters/",
+            "name": "BlinkenSisters"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "url": "https://annejan.com/konsool/app/com.annejan.blood/",
+            "name": "Blood"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "url": "https://annejan.com/konsool/app/com.annejan.julius/",
+            "name": "Caesar III"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "url": "https://annejan.com/konsool/app/com.annejan.fodder/",
+            "name": "Cannon Fodder"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "url": "https://annejan.com/konsool/app/com.annejan.dethrace/",
+            "name": "Carmageddon"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "url": "https://annejan.com/konsool/app/nl.mansoft.catchtheapple/",
+            "name": "Catch the apple"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "url": "https://annejan.com/konsool/app/com.github.siviqt.chronos/",
+            "name": "CHRONOS"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "url": "https://annejan.com/konsool/app/com.github.sebastius.comicchat/",
+            "name": "Comic Chat"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "url": "https://annejan.com/konsool/app/com.annejan.keen/",
+            "name": "Commander Keen"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "url": "https://annejan.com/konsool/app/nl.ranzbak.c64/",
+            "name": "Commodore 64 emulator"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "url": "https://annejan.com/konsool/app/at.cavac.cpuburn/",
+            "name": "CPU Burn"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "url": "https://annejan.com/konsool/app/com.annejan.darkforces/",
+            "name": "Dark Forces"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "url": "https://annejan.com/konsool/app/com.annejan.decay/",
+            "name": "Decay"
+          },
+          {
+            "@type": "ListItem",
+            "position": 21,
+            "url": "https://annejan.com/konsool/app/com.annejan.descent/",
+            "name": "Descent"
+          },
+          {
+            "@type": "ListItem",
+            "position": 22,
+            "url": "https://annejan.com/konsool/app/com.annejan.descent3/",
+            "name": "Descent 3"
+          },
+          {
+            "@type": "ListItem",
+            "position": 23,
+            "url": "https://annejan.com/konsool/app/com.annejan.descent2/",
+            "name": "Descent II"
+          },
+          {
+            "@type": "ListItem",
+            "position": 24,
+            "url": "https://annejan.com/konsool/app/com.annejan.devilutionx/",
+            "name": "Diablo"
+          },
+          {
+            "@type": "ListItem",
+            "position": 25,
+            "url": "https://annejan.com/konsool/app/nl.daandobber.discomatsu/",
+            "name": "Disc-O-Matsu"
+          },
+          {
+            "@type": "ListItem",
+            "position": 26,
+            "url": "https://annejan.com/konsool/app/com.annejan.doom/",
+            "name": "Doom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 27,
+            "url": "https://annejan.com/konsool/app/com.annejan.dosbox/",
+            "name": "DOSBox"
+          },
+          {
+            "@type": "ListItem",
+            "position": 28,
+            "url": "https://annejan.com/konsool/app/com.annejan.duke3d/",
+            "name": "Duke Nukem 3D"
+          },
+          {
+            "@type": "ListItem",
+            "position": 29,
+            "url": "https://annejan.com/konsool/app/com.github.samxplogs.taneth/",
+            "name": "ETH Tester"
+          },
+          {
+            "@type": "ListItem",
+            "position": 30,
+            "url": "https://annejan.com/konsool/app/com.github.siviqt.eyes/",
+            "name": "Eyes"
+          },
+          {
+            "@type": "ListItem",
+            "position": 31,
+            "url": "https://annejan.com/konsool/app/com.github.sebastius.fahrplan/",
+            "name": "Fahrplan"
+          },
+          {
+            "@type": "ListItem",
+            "position": 32,
+            "url": "https://annejan.com/konsool/app/com.annejan.fallout/",
+            "name": "Fallout"
+          },
+          {
+            "@type": "ListItem",
+            "position": 33,
+            "url": "https://annejan.com/konsool/app/com.annejan.fallout2/",
+            "name": "Fallout 2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 34,
+            "url": "https://annejan.com/konsool/app/com.annejan.fallout-ce/",
+            "name": "Fallout engine"
+          },
+          {
+            "@type": "ListItem",
+            "position": 35,
+            "url": "https://annejan.com/konsool/app/com.annejan.firstlight/",
+            "name": "First Light"
+          },
+          {
+            "@type": "ListItem",
+            "position": 36,
+            "url": "https://annejan.com/konsool/app/com.annejan.flashback/",
+            "name": "Flashback"
+          },
+          {
+            "@type": "ListItem",
+            "position": 37,
+            "url": "https://annejan.com/konsool/app/at.cavac.floppybird/",
+            "name": "Floppy Bird GL"
+          },
+          {
+            "@type": "ListItem",
+            "position": 38,
+            "url": "https://annejan.com/konsool/app/com.annejan.foldandshatter/",
+            "name": "Fold and Shatter"
+          },
+          {
+            "@type": "ListItem",
+            "position": 39,
+            "url": "https://annejan.com/konsool/app/com.annejan.frotz/",
+            "name": "Frotz"
+          },
+          {
+            "@type": "ListItem",
+            "position": 40,
+            "url": "https://annejan.com/konsool/app/com.github.samxplogs.tanflip/",
+            "name": "FZ Remote"
+          },
+          {
+            "@type": "ListItem",
+            "position": 41,
+            "url": "https://annejan.com/konsool/app/com.github.siviqt.gadget/",
+            "name": "Gadget"
+          },
+          {
+            "@type": "ListItem",
+            "position": 42,
+            "url": "https://annejan.com/konsool/app/com.github.siviqt.gaijin/",
+            "name": "Gaijin"
+          },
+          {
+            "@type": "ListItem",
+            "position": 43,
+            "url": "https://annejan.com/konsool/app/com.annejan.glest/",
+            "name": "Glest"
+          },
+          {
+            "@type": "ListItem",
+            "position": 44,
+            "url": "https://annejan.com/konsool/app/at.cavac.graceloader/",
+            "name": "Graceloader"
+          },
+          {
+            "@type": "ListItem",
+            "position": 45,
+            "url": "https://annejan.com/konsool/app/com.annejan.grim/",
+            "name": "Grim Fandango"
+          },
+          {
+            "@type": "ListItem",
+            "position": 46,
+            "url": "https://annejan.com/konsool/app/com.annejan.openrw/",
+            "name": "GTA III (OpenRW)"
+          },
+          {
+            "@type": "ListItem",
+            "position": 47,
+            "url": "https://annejan.com/konsool/app/com.annejan.halflife/",
+            "name": "Half-Life"
+          },
+          {
+            "@type": "ListItem",
+            "position": 48,
+            "url": "https://annejan.com/konsool/app/com.annejan.fheroes2/",
+            "name": "Heroes of Might and Magic II"
+          },
+          {
+            "@type": "ListItem",
+            "position": 49,
+            "url": "https://annejan.com/konsool/app/com.annejan.hexen2/",
+            "name": "Hexen II"
+          },
+          {
+            "@type": "ListItem",
+            "position": 50,
+            "url": "https://annejan.com/konsool/app/at.cavac.hh2027emu/",
+            "name": "HH2027emu"
+          },
+          {
+            "@type": "ListItem",
+            "position": 51,
+            "url": "https://annejan.com/konsool/app/com.irak4t0n.howboyadvance/",
+            "name": "HowBoyAdvance"
+          },
+          {
+            "@type": "ListItem",
+            "position": 52,
+            "url": "https://annejan.com/konsool/app/com.irak4t0n.howboymatsu/",
+            "name": "HowBoyMatsu"
+          },
+          {
+            "@type": "ListItem",
+            "position": 53,
+            "url": "https://annejan.com/konsool/app/lgbt.sky.imagewag/",
+            "name": "ImageWag"
+          },
+          {
+            "@type": "ListItem",
+            "position": 54,
+            "url": "https://annejan.com/konsool/app/com.github.sebastius.immich/",
+            "name": "Immich"
+          },
+          {
+            "@type": "ListItem",
+            "position": 55,
+            "url": "https://annejan.com/konsool/app/com.annejan.ink/",
+            "name": "Ink"
+          },
+          {
+            "@type": "ListItem",
+            "position": 56,
+            "url": "https://annejan.com/konsool/app/de.asaril.tanmatsu.ircam/",
+            "name": "IR Camera"
+          },
+          {
+            "@type": "ListItem",
+            "position": 57,
+            "url": "https://annejan.com/konsool/app/com.annejan.jazz2/",
+            "name": "Jazz Jackrabbit 2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 58,
+            "url": "https://annejan.com/konsool/app/com.annejan.jediknight/",
+            "name": "Jedi Knight - Dark Forces II"
+          },
+          {
+            "@type": "ListItem",
+            "position": 59,
+            "url": "https://annejan.com/konsool/app/at.cavac.key-led-indicator/",
+            "name": "Key LED Indicator"
+          },
+          {
+            "@type": "ListItem",
+            "position": 60,
+            "url": "https://annejan.com/konsool/app/nl.daandobber.kodiremote/",
+            "name": "Kodi Remote"
+          },
+          {
+            "@type": "ListItem",
+            "position": 61,
+            "url": "https://annejan.com/konsool/app/com.annejan.lba2/",
+            "name": "Little Big Adventure 2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 62,
+            "url": "https://annejan.com/konsool/app/nl.nicolaielectronics.logicanalyzer/",
+            "name": "Logic analyzer"
+          },
+          {
+            "@type": "ListItem",
+            "position": 63,
+            "url": "https://annejan.com/konsool/app/com.annejan.masagin/",
+            "name": "Masagin"
+          },
+          {
+            "@type": "ListItem",
+            "position": 64,
+            "url": "https://annejan.com/konsool/app/com.annejan.moo/",
+            "name": "Master of Orion"
+          },
+          {
+            "@type": "ListItem",
+            "position": 65,
+            "url": "https://annejan.com/konsool/app/nl.daandobber.matrixmatsu/",
+            "name": "MatrixMatsu"
+          },
+          {
+            "@type": "ListItem",
+            "position": 66,
+            "url": "https://annejan.com/konsool/app/com.irak4t0n.matsumonstermesh/",
+            "name": "MatsuMonsterMesh"
+          },
+          {
+            "@type": "ListItem",
+            "position": 67,
+            "url": "https://annejan.com/konsool/app/hu.zh4ck.matter/",
+            "name": "Matter comms"
+          },
+          {
+            "@type": "ListItem",
+            "position": 68,
+            "url": "https://annejan.com/konsool/app/nl.cj.meshcore/",
+            "name": "MeshCore"
+          },
+          {
+            "@type": "ListItem",
+            "position": 69,
+            "url": "https://annejan.com/konsool/app/nl.mansoft.micropython/",
+            "name": "Micropython"
+          },
+          {
+            "@type": "ListItem",
+            "position": 70,
+            "url": "https://annejan.com/konsool/app/com.github.sebastius.mmbasic/",
+            "name": "MMBasic"
+          },
+          {
+            "@type": "ListItem",
+            "position": 71,
+            "url": "https://annejan.com/konsool/app/com.github.sebastius.modplayer/",
+            "name": "MOD Player"
+          },
+          {
+            "@type": "ListItem",
+            "position": 72,
+            "url": "https://annejan.com/konsool/app/nl.mansoft.mqtt/",
+            "name": "MQTT demo"
+          },
+          {
+            "@type": "ListItem",
+            "position": 73,
+            "url": "https://annejan.com/konsool/app/fi.ps.multimesh/",
+            "name": "MultiMesh"
+          },
+          {
+            "@type": "ListItem",
+            "position": 74,
+            "url": "https://annejan.com/konsool/app/at.cavac.musicplayer/",
+            "name": "Music Player"
+          },
+          {
+            "@type": "ListItem",
+            "position": 75,
+            "url": "https://annejan.com/konsool/app/at.cavac.musicalkeyboard/",
+            "name": "Musical Keyboard GL"
+          },
+          {
+            "@type": "ListItem",
+            "position": 76,
+            "url": "https://annejan.com/konsool/app/nl.daandobber.musicmaker/",
+            "name": "MusicMaker"
+          },
+          {
+            "@type": "ListItem",
+            "position": 77,
+            "url": "https://annejan.com/konsool/app/nl.daandobber.musicplayer/",
+            "name": "MusicPlayer"
+          },
+          {
+            "@type": "ListItem",
+            "position": 78,
+            "url": "https://annejan.com/konsool/app/net.scheffers.neiro/",
+            "name": "Neiro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 79,
+            "url": "https://annejan.com/konsool/app/nl.nicolaielectronics.nfctoolbox/",
+            "name": "NFC toolbox"
+          },
+          {
+            "@type": "ListItem",
+            "position": 80,
+            "url": "https://annejan.com/konsool/app/com.annejan.nightshift/",
+            "name": "Night Shift"
+          },
+          {
+            "@type": "ListItem",
+            "position": 81,
+            "url": "https://annejan.com/konsool/app/team.badge.nofrendo/",
+            "name": "Nofrendo NES emulator"
+          },
+          {
+            "@type": "ListItem",
+            "position": 82,
+            "url": "https://annejan.com/konsool/app/com.annejan.nurdandnew2026/",
+            "name": "NURD AND NEW 2026"
+          },
+          {
+            "@type": "ListItem",
+            "position": 83,
+            "url": "https://annejan.com/konsool/app/com.github.sebastius.omf/",
+            "name": "One Must Fall 2097"
+          },
+          {
+            "@type": "ListItem",
+            "position": 84,
+            "url": "https://annejan.com/konsool/app/com.annejan.opendune/",
+            "name": "OpenDUNE"
+          },
+          {
+            "@type": "ListItem",
+            "position": 85,
+            "url": "https://annejan.com/konsool/app/nl.daandobber.openjazz/",
+            "name": "OpenJazz"
+          },
+          {
+            "@type": "ListItem",
+            "position": 86,
+            "url": "https://annejan.com/konsool/app/com.annejan.openlara/",
+            "name": "OpenLara"
+          },
+          {
+            "@type": "ListItem",
+            "position": 87,
+            "url": "https://annejan.com/konsool/app/com.annejan.openttd/",
+            "name": "OpenTTD"
+          },
+          {
+            "@type": "ListItem",
+            "position": 88,
+            "url": "https://annejan.com/konsool/app/com.annejan.openxcom/",
+            "name": "OpenXcom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 89,
+            "url": "https://annejan.com/konsool/app/nl.nicolaielectronics.pc98/",
+            "name": "PC-98 emulator"
+          },
+          {
+            "@type": "ListItem",
+            "position": 90,
+            "url": "https://annejan.com/konsool/app/com.annejan.picodrive/",
+            "name": "PicoDrive"
+          },
+          {
+            "@type": "ListItem",
+            "position": 91,
+            "url": "https://annejan.com/konsool/app/com.annejan.pinball/",
+            "name": "Pinball Fantasies - Dreams - Illusions - Epic"
+          },
+          {
+            "@type": "ListItem",
+            "position": 92,
+            "url": "https://annejan.com/konsool/app/at.cavac.placeinvaders/",
+            "name": "Place Invaders GL"
+          },
+          {
+            "@type": "ListItem",
+            "position": 93,
+            "url": "https://annejan.com/konsool/app/at.cavac.pogn/",
+            "name": "POGN GL"
+          },
+          {
+            "@type": "ListItem",
+            "position": 94,
+            "url": "https://annejan.com/konsool/app/com.annejan.portals/",
+            "name": "Portals"
+          },
+          {
+            "@type": "ListItem",
+            "position": 95,
+            "url": "https://annejan.com/konsool/app/at.cavac.powerinfo/",
+            "name": "Power Info"
+          },
+          {
+            "@type": "ListItem",
+            "position": 96,
+            "url": "https://annejan.com/konsool/app/com.annejan.prehistorik2/",
+            "name": "Prehistorik 2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 97,
+            "url": "https://annejan.com/konsool/app/com.annejan.pop/",
+            "name": "Prince of Persia"
+          },
+          {
+            "@type": "ListItem",
+            "position": 98,
+            "url": "https://annejan.com/konsool/app/com.annejan.quake/",
+            "name": "Quake"
+          },
+          {
+            "@type": "ListItem",
+            "position": 99,
+            "url": "https://annejan.com/konsool/app/com.annejan.quake2/",
+            "name": "Quake II"
+          },
+          {
+            "@type": "ListItem",
+            "position": 100,
+            "url": "https://annejan.com/konsool/app/com.annejan.quake3/",
+            "name": "Quake III Arena"
+          },
+          {
+            "@type": "ListItem",
+            "position": 101,
+            "url": "https://annejan.com/konsool/app/at.cavac.racethesynth/",
+            "name": "Race the Synth GL"
+          },
+          {
+            "@type": "ListItem",
+            "position": 102,
+            "url": "https://annejan.com/konsool/app/com.annejan.redalert/",
+            "name": "Red Alert"
+          },
+          {
+            "@type": "ListItem",
+            "position": 103,
+            "url": "https://annejan.com/konsool/app/com.annejan.redneckrampage/",
+            "name": "Redneck Rampage"
+          },
+          {
+            "@type": "ListItem",
+            "position": 104,
+            "url": "https://annejan.com/konsool/app/com.annejan.rct/",
+            "name": "RollerCoaster Tycoon 2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 105,
+            "url": "https://annejan.com/konsool/app/at.cavac.santasrun/",
+            "name": "Santas Run"
+          },
+          {
+            "@type": "ListItem",
+            "position": 106,
+            "url": "https://annejan.com/konsool/app/at.cavac.screenshot/",
+            "name": "Screenshot"
+          },
+          {
+            "@type": "ListItem",
+            "position": 107,
+            "url": "https://annejan.com/konsool/app/com.annejan.scummvm/",
+            "name": "ScummVM"
+          },
+          {
+            "@type": "ListItem",
+            "position": 108,
+            "url": "https://annejan.com/konsool/app/com.github.sebastius.fetch/",
+            "name": "SD Fetch"
+          },
+          {
+            "@type": "ListItem",
+            "position": 109,
+            "url": "https://annejan.com/konsool/app/com.github.n0p.sdr-dv/",
+            "name": "SDR DMR/TETRA"
+          },
+          {
+            "@type": "ListItem",
+            "position": 110,
+            "url": "https://annejan.com/konsool/app/com.github.psychic-nl.tanmatsu-serial-terminal/",
+            "name": "Serial terminal"
+          },
+          {
+            "@type": "ListItem",
+            "position": 111,
+            "url": "https://annejan.com/konsool/app/com.annejan.shadowwarrior/",
+            "name": "Shadow Warrior"
+          },
+          {
+            "@type": "ListItem",
+            "position": 112,
+            "url": "https://annejan.com/konsool/app/com.github.siviqt.spacebattles/",
+            "name": "Spacebattles"
+          },
+          {
+            "@type": "ListItem",
+            "position": 113,
+            "url": "https://annejan.com/konsool/app/nl.mansoft.spiro/",
+            "name": "Spirograph"
+          },
+          {
+            "@type": "ListItem",
+            "position": 114,
+            "url": "https://annejan.com/konsool/app/com.github.sebastius.sshterm/",
+            "name": "SSH Terminal"
+          },
+          {
+            "@type": "ListItem",
+            "position": 115,
+            "url": "https://annejan.com/konsool/app/nl.nickbouwhuis.sshmatsu/",
+            "name": "SSHmatsu"
+          },
+          {
+            "@type": "ListItem",
+            "position": 116,
+            "url": "https://annejan.com/konsool/app/at.cavac.startup/",
+            "name": "Startup Sound"
+          },
+          {
+            "@type": "ListItem",
+            "position": 117,
+            "url": "https://annejan.com/konsool/app/com.annejan.supaplex/",
+            "name": "Supaplex"
+          },
+          {
+            "@type": "ListItem",
+            "position": 118,
+            "url": "https://annejan.com/konsool/app/com.annejan.snes/",
+            "name": "Super Nintendo"
+          },
+          {
+            "@type": "ListItem",
+            "position": 119,
+            "url": "https://annejan.com/konsool/app/com.annejan.supertux/",
+            "name": "SuperTux"
+          },
+          {
+            "@type": "ListItem",
+            "position": 120,
+            "url": "https://annejan.com/konsool/app/com.annejan.freesynd/",
+            "name": "Syndicate"
+          },
+          {
+            "@type": "ListItem",
+            "position": 121,
+            "url": "https://annejan.com/konsool/app/at.cavac.showreel/",
+            "name": "SynthEngine Showreel"
+          },
+          {
+            "@type": "ListItem",
+            "position": 122,
+            "url": "https://annejan.com/konsool/app/at.cavac.synthminer/",
+            "name": "SynthMiner"
+          },
+          {
+            "@type": "ListItem",
+            "position": 123,
+            "url": "https://annejan.com/konsool/app/com.annejan.systemshock/",
+            "name": "System Shock"
+          },
+          {
+            "@type": "ListItem",
+            "position": 124,
+            "url": "https://annejan.com/konsool/app/hu.zh4ck.tirc/",
+            "name": "T-IRC"
+          },
+          {
+            "@type": "ListItem",
+            "position": 125,
+            "url": "https://annejan.com/konsool/app/at.cavac.tadoom/",
+            "name": "TaDOOM"
+          },
+          {
+            "@type": "ListItem",
+            "position": 126,
+            "url": "https://annejan.com/konsool/app/fi.oh1w.tanmatsu-sdr/",
+            "name": "Tanmatsu SDR"
+          },
+          {
+            "@type": "ListItem",
+            "position": 127,
+            "url": "https://annejan.com/konsool/app/at.cavac.tanmatype/",
+            "name": "Tanmatype camera"
+          },
+          {
+            "@type": "ListItem",
+            "position": 128,
+            "url": "https://annejan.com/konsool/app/com.github.siviqt.tanradio/",
+            "name": "TanRadio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 129,
+            "url": "https://annejan.com/konsool/app/com.github.sebastius.teletekst/",
+            "name": "Teletekst"
+          },
+          {
+            "@type": "ListItem",
+            "position": 130,
+            "url": "https://annejan.com/konsool/app/com.annejan.settlers2/",
+            "name": "The Settlers II"
+          },
+          {
+            "@type": "ListItem",
+            "position": 131,
+            "url": "https://annejan.com/konsool/app/com.annejan.uqm/",
+            "name": "The Ur-Quan Masters"
+          },
+          {
+            "@type": "ListItem",
+            "position": 132,
+            "url": "https://annejan.com/konsool/app/at.cavac.thecube/",
+            "name": "TheCube GL"
+          },
+          {
+            "@type": "ListItem",
+            "position": 133,
+            "url": "https://annejan.com/konsool/app/com.annejan.themehospital/",
+            "name": "Theme Hospital"
+          },
+          {
+            "@type": "ListItem",
+            "position": 134,
+            "url": "https://annejan.com/konsool/app/com.github.sebastius.tiberiandawn/",
+            "name": "Tiberian Dawn"
+          },
+          {
+            "@type": "ListItem",
+            "position": 135,
+            "url": "https://annejan.com/konsool/app/com.annejan.tic80/",
+            "name": "TIC-80"
+          },
+          {
+            "@type": "ListItem",
+            "position": 136,
+            "url": "https://annejan.com/konsool/app/com.annejan.tiefighter/",
+            "name": "TIE Fighter"
+          },
+          {
+            "@type": "ListItem",
+            "position": 137,
+            "url": "https://annejan.com/konsool/app/com.annejan.titus/",
+            "name": "Titus the Fox"
+          },
+          {
+            "@type": "ListItem",
+            "position": 138,
+            "url": "https://annejan.com/konsool/app/com.annejan.totala/",
+            "name": "Total Annihilation"
+          },
+          {
+            "@type": "ListItem",
+            "position": 139,
+            "url": "https://annejan.com/konsool/app/com.annejan.kingdoms/",
+            "name": "Total Annihilation Kingdoms"
+          },
+          {
+            "@type": "ListItem",
+            "position": 140,
+            "url": "https://annejan.com/konsool/app/gb.heathenuk.trackmatsu/",
+            "name": "Trackmatsu"
+          },
+          {
+            "@type": "ListItem",
+            "position": 141,
+            "url": "https://annejan.com/konsool/app/at.cavac.turret/",
+            "name": "Turret"
+          },
+          {
+            "@type": "ListItem",
+            "position": 142,
+            "url": "https://annejan.com/konsool/app/com.annejan.tuxracer/",
+            "name": "Tux Racer"
+          },
+          {
+            "@type": "ListItem",
+            "position": 143,
+            "url": "https://annejan.com/konsool/app/com.lunardr4gn.typewriter/",
+            "name": "Typewriter"
+          },
+          {
+            "@type": "ListItem",
+            "position": 144,
+            "url": "https://annejan.com/konsool/app/com.annejan.tyrian/",
+            "name": "Tyrian 2000"
+          },
+          {
+            "@type": "ListItem",
+            "position": 145,
+            "url": "https://annejan.com/konsool/app/com.annejan.ultima7/",
+            "name": "Ultima VII"
+          },
+          {
+            "@type": "ListItem",
+            "position": 146,
+            "url": "https://annejan.com/konsool/app/com.annejan.unbroken/",
+            "name": "Unbroken"
+          },
+          {
+            "@type": "ListItem",
+            "position": 147,
+            "url": "https://annejan.com/konsool/app/at.cavac.paperclips/",
+            "name": "Universal Paperclips GL"
+          },
+          {
+            "@type": "ListItem",
+            "position": 148,
+            "url": "https://annejan.com/konsool/app/com.annejan.unreal/",
+            "name": "Unreal"
+          },
+          {
+            "@type": "ListItem",
+            "position": 149,
+            "url": "https://annejan.com/konsool/app/nl.nicolaielectronics.usbserial/",
+            "name": "USB CDC serial port"
+          },
+          {
+            "@type": "ListItem",
+            "position": 150,
+            "url": "https://annejan.com/konsool/app/nl.nicolaielectronics.usbmsc/",
+            "name": "USB disk drive"
+          },
+          {
+            "@type": "ListItem",
+            "position": 151,
+            "url": "https://annejan.com/konsool/app/com.annejan.usb-hid-host/",
+            "name": "USB HID host"
+          },
+          {
+            "@type": "ListItem",
+            "position": 152,
+            "url": "https://annejan.com/konsool/app/nl.nicolaielectronics.keyboard/",
+            "name": "USB HID keyboard"
+          },
+          {
+            "@type": "ListItem",
+            "position": 153,
+            "url": "https://annejan.com/konsool/app/nl.mansoft.vt01a/",
+            "name": "VT01A"
+          },
+          {
+            "@type": "ListItem",
+            "position": 154,
+            "url": "https://annejan.com/konsool/app/com.wadamesh.wadamesh/",
+            "name": "WadaMesh"
+          },
+          {
+            "@type": "ListItem",
+            "position": 155,
+            "url": "https://annejan.com/konsool/app/com.github.sebastius.weather/",
+            "name": "Weather station"
+          },
+          {
+            "@type": "ListItem",
+            "position": 156,
+            "url": "https://annejan.com/konsool/app/nl.cj.wifianalyzer/",
+            "name": "WiFi Analyzer"
+          },
+          {
+            "@type": "ListItem",
+            "position": 157,
+            "url": "https://annejan.com/konsool/app/de.saarbastler.wifiscanner/",
+            "name": "WifiScanner"
+          },
+          {
+            "@type": "ListItem",
+            "position": 158,
+            "url": "https://annejan.com/konsool/app/com.annejan.wc1/",
+            "name": "Wing Commander"
+          },
+          {
+            "@type": "ListItem",
+            "position": 159,
+            "url": "https://annejan.com/konsool/app/com.annejan.wipeout/",
+            "name": "wipEout"
+          },
+          {
+            "@type": "ListItem",
+            "position": 160,
+            "url": "https://annejan.com/konsool/app/com.annejan.xwing/",
+            "name": "X-Wing"
+          },
+          {
+            "@type": "ListItem",
+            "position": 161,
+            "url": "https://annejan.com/konsool/app/at.cavac.zoetrope/",
+            "name": "Zotoropu"
+          }
+        ]
+      }
+    </script>
+    <!-- konsool-ld:end -->
     <link rel="stylesheet" href="/style.css" />
     <link rel="stylesheet" href="/konsool/konsool.css" />
     <script src="/fx/transit.js" defer></script>
@@ -33,14 +1041,14 @@
         <a href="/" id="home" class="fade" title="Home"><img src="/ajb.svg" width="603" height="781" alt="Anne Jan Brouwer – home" /></a>
         <div>
           <h1>Konsool apps</h1>
-          <h2>From the browser</h2>
+          <p class="sub">From the browser</p>
         </div>
         <p class="www">annejan.com</p>
       </header>
 
       <main class="store">
         <section class="konsool" aria-labelledby="connect-title">
-          <h3 id="connect-title">Your Konsool</h3>
+          <h2 id="connect-title">Your Konsool</h2>
           <details id="howto" class="howto" open>
             <summary>How it works</summary>
             <p>Every app in the Konsool's app repository, the one its launcher's app store uses. Install, update or remove them from here, over USB. New to the Konsool? <a href="https://badge.team/docs/badges/konsool/">Badge.Team's Konsool docs</a>. No Konsool yet? It is made and sold by <a href="https://nicolaielectronics.nl/tanmatsu/">Nicolai Electronics, as the Tanmatsu</a>.</p>
@@ -58,22 +1066,195 @@
           <p class="note">It works in Chrome and Edge. On Linux the browser may only open the Konsool with badgelink's udev rule, <code>60-badgelink.rules</code>, in <code>/etc/udev/rules.d/</code>.</p>
         </section>
 
-        <section class="filters" aria-label="Find an app">
+        <!-- The cards are in the same section as the search, so on a phone the search box can stay
+             at the top (sticky) all the way down the list. -->
+        <section class="filters" aria-labelledby="apps-title">
+          <h2 id="apps-title">Apps</h2>
           <p id="repo" class="note"></p>
           <input id="search" type="search" placeholder="Search apps" aria-label="Search apps" autocomplete="off" />
           <div id="categories" class="chips" role="group" aria-label="Categories"></div>
+          <div id="by" class="chips" role="group" aria-label="Maker" hidden><button type="button" aria-pressed="true"></button></div>
           <div id="only" class="chips" role="group" aria-label="Show" hidden>
             <button type="button" data-only="" aria-pressed="true">every app</button>
-            <button type="button" data-only="installed" aria-pressed="false">on my Konsool</button>
-            <button type="button" data-only="updates" aria-pressed="false">updates</button>
+            <button type="button" data-only="new" aria-pressed="false" hidden>new</button>
+            <button type="button" data-only="ready" aria-pressed="false">ready to play</button>
+            <button type="button" data-only="files" aria-pressed="false">needs your files</button>
+            <button type="button" data-only="installed" aria-pressed="false" hidden>on my Konsool</button>
+            <button type="button" data-only="updates" aria-pressed="false" hidden>updates</button>
           </div>
           <p id="shown" class="note" role="status"></p>
+          <div id="apps" class="cards">
+            <p>Loading the app repository…</p>
+            <!-- Every app, as plain links to its own page, for a reader without the cards; store.js
+                 empties #apps when it draws them. Written by konsool/build-pages.py. -->
+            <!-- konsool-apps:begin -->
+            <ul class="fallback">
+              <li><a href="/konsool/app/com.annejan.abuse/">Abuse</a> <span>The dark run and gun game Abuse by Crack dot Com with music and effects and saved games.…</span></li>
+              <li><a href="/konsool/app/com.github.siviqt.adsb/">ADS-B Radar</a> <span>Aircraft map and radar with arrivals and statistics</span></li>
+              <li><a href="/konsool/app/at.cavac.ayb/">All Your Base</a> <span>Are Belong To Us</span></li>
+              <li><a href="/konsool/app/com.annejan.amiga/">Amiga emulator</a> <span>Amiga 500 1200 CD32 and CDTV emulator (esp32ami and Musashi). Bring your own Kickstart…</span></li>
+              <li><a href="/konsool/app/com.github.sebastius.badgeflasher/">Badge Flasher</a> <span>Flash another WHY2025 badge from this one like the web flasher does. Launcher updates…</span></li>
+              <li><a href="/konsool/app/at.cavac.ballz/">Ballz GL</a> <span>Ballz demo in RGB888</span></li>
+              <li><a href="/konsool/app/nl.nicolaielectronics.catprinter/">BLE cat printer</a> <span>App for controlling a cat printer</span></li>
+              <li><a href="/konsool/app/at.cavac.blinkensisters/">BlinkenSisters</a> <span>BlinkenSisters - Hunt for the Lost Pixels</span></li>
+              <li><a href="/konsool/app/com.annejan.blood/">Blood</a> <span>Blood (1997) and its add-on Cryptic Passage on the NBlood engine. 37 to 60 frames a…</span></li>
+              <li><a href="/konsool/app/com.annejan.julius/">Caesar III</a> <span>Caesar III (1998) on Julius - build and govern a Roman city. Bring your own data - the…</span></li>
+              <li><a href="/konsool/app/com.annejan.fodder/">Cannon Fodder</a> <span>Cannon Fodder and Cannon Fodder 2 on the OpenFodder engine with sound and music. Keys or…</span></li>
+              <li><a href="/konsool/app/com.annejan.dethrace/">Carmageddon</a> <span>Carmageddon (1997) on dethrace with sound and CD music. Bring your own data - the DATA…</span></li>
+              <li><a href="/konsool/app/nl.mansoft.catchtheapple/">Catch the apple</a> <span>Catch the apple based on mch2022 game</span></li>
+              <li><a href="/konsool/app/com.github.siviqt.chronos/">CHRONOS</a> <span>Time keeping app with complications</span></li>
+              <li><a href="/konsool/app/com.github.sebastius.comicchat/">Comic Chat</a> <span>IRC as a comic strip like Microsoft Comic Chat or as plain IRC. Several channels at once…</span></li>
+              <li><a href="/konsool/app/com.annejan.keen/">Commander Keen</a> <span>Commander Keen 1 to 5 on Commander Genius with sound and music. Bring your own data…</span></li>
+              <li><a href="/konsool/app/nl.ranzbak.c64/">Commodore 64 emulator</a> <span>C64 emulator based on T-HMI-C64</span></li>
+              <li><a href="/konsool/app/at.cavac.cpuburn/">CPU Burn</a> <span>CPU and power tests</span></li>
+              <li><a href="/konsool/app/com.annejan.darkforces/">Dark Forces</a> <span>Star Wars Dark Forces from 1995 on The Force Engine. Bring your own data - DARK.GOB and…</span></li>
+              <li><a href="/konsool/app/com.annejan.decay/">Decay</a> <span>A demoscene demo. A school programme from 1987 teaches THE LEAF until something in the…</span></li>
+              <li><a href="/konsool/app/com.annejan.descent/">Descent</a> <span>Descent (1995) on DXX-Rebirth with the software renderer and sound and music. USB mouse…</span></li>
+              <li><a href="/konsool/app/com.annejan.descent3/">Descent 3</a> <span>Descent 3 (1999) on its open source engine drawn in software with sound and music.…</span></li>
+              <li><a href="/konsool/app/com.annejan.descent2/">Descent II</a> <span>Descent II (1996) on DXX-Rebirth with the software renderer and sound and music. USB…</span></li>
+              <li><a href="/konsool/app/com.annejan.devilutionx/">Diablo</a> <span>Diablo (1996) and Hellfire on DevilutionX with music and sound. Bring your own data…</span></li>
+              <li><a href="/konsool/app/nl.daandobber.discomatsu/">Disc-O-Matsu</a> <span>USB CD and DVD audio player for Tanmatsu</span></li>
+              <li><a href="/konsool/app/com.annejan.doom/">Doom</a> <span>Doom - Doom II - Final Doom - Heretic and Hexen on Crispy Doom with sound and OPL music.…</span></li>
+              <li><a href="/konsool/app/com.annejan.dosbox/">DOSBox</a> <span>DOS PC emulator - DOSBox Pure plus a FreeDOS PC on tiny386 (experimental). Bring your…</span></li>
+              <li><a href="/konsool/app/com.annejan.duke3d/">Duke Nukem 3D</a> <span>Duke Nukem 3D (1996) on Chocolate Duke3D with sound and OPL3 music. Bring your own data…</span></li>
+              <li><a href="/konsool/app/com.github.samxplogs.taneth/">ETH Tester</a> <span>Ethernet tester (IPv4 and IPv6) with a USB Ethernet adapter</span></li>
+              <li><a href="/konsool/app/com.github.siviqt.eyes/">Eyes</a> <span>Motion activated mood and personality widget.</span></li>
+              <li><a href="/konsool/app/com.github.sebastius.fahrplan/">Fahrplan</a> <span>The schedule of the 40th Chaos Communication Congress (40C3). Star talks and walk…</span></li>
+              <li><a href="/konsool/app/com.annejan.fallout/">Fallout</a> <span>Fallout (1997) on Fallout Community Edition with music and sound and the films. Bring…</span></li>
+              <li><a href="/konsool/app/com.annejan.fallout2/">Fallout 2</a> <span>Fallout 2 (1998) on Fallout Community Edition with music and sound and the films. Bring…</span></li>
+              <li><a href="/konsool/app/com.annejan.fallout-ce/">Fallout engine</a> <span>Fallout Community Edition for Fallout and Fallout 2. Used by the Fallout and Fallout 2…</span></li>
+              <li><a href="/konsool/app/com.annejan.firstlight/">First Light</a> <span>A demoscene demo. Two and a half minutes from space down to a land at sunrise with its…</span></li>
+              <li><a href="/konsool/app/com.annejan.flashback/">Flashback</a> <span>Flashback (Delphine Software 1992) on the REminiscence engine with music and effects and…</span></li>
+              <li><a href="/konsool/app/at.cavac.floppybird/">Floppy Bird GL</a> <span>Fly a floppy through pipe gaps</span></li>
+              <li><a href="/konsool/app/com.annejan.foldandshatter/">Fold and Shatter</a> <span>A 48 second demo part. A city folds into a tube and breaks like glass and falls as sand.…</span></li>
+              <li><a href="/konsool/app/com.annejan.frotz/">Frotz</a> <span>Play Infocom text adventures such as Zork I to III and Beyond Zork and Zork Zero with…</span></li>
+              <li><a href="/konsool/app/com.github.samxplogs.tanflip/">FZ Remote</a> <span>Mirror and control a Flipper Zero over USB</span></li>
+              <li><a href="/konsool/app/com.github.siviqt.gadget/">Gadget</a> <span>Six workspaces for Tanmatsu</span></li>
+              <li><a href="/konsool/app/com.github.siviqt.gaijin/">Gaijin</a> <span>Native Linux with local and USB consoles and persistent SD state for Tanmatsu rev7.</span></li>
+              <li><a href="/konsool/app/com.annejan.glest/">Glest</a> <span>Harvest - build - and fight up to three computer players. The 3D strategy game Glest…</span></li>
+              <li><a href="/konsool/app/at.cavac.graceloader/">Graceloader</a> <span>Shared loader for Cavacs apps</span></li>
+              <li><a href="/konsool/app/com.annejan.grim/">Grim Fandango</a> <span>Grim Fandango on ScummVM with its software renderer. Bring your own data - the files of…</span></li>
+              <li><a href="/konsool/app/com.annejan.openrw/">GTA III (OpenRW)</a> <span>Grand Theft Auto III on the open OpenRW engine with a software renderer. Bring your own…</span></li>
+              <li><a href="/konsool/app/com.annejan.halflife/">Half-Life</a> <span>Half-Life (1998) with Opposing Force and Blue Shift on Xash3D FWGS. Bring your own data…</span></li>
+              <li><a href="/konsool/app/com.annejan.fheroes2/">Heroes of Might and Magic II</a> <span>Heroes of Might and Magic II on the fheroes2 engine. Bring your own data - the DATA and…</span></li>
+              <li><a href="/konsool/app/com.annejan.hexen2/">Hexen II</a> <span>Hexen II (1997) on Hammer of Thyrion with the software renderer and sound and OPL3…</span></li>
+              <li><a href="/konsool/app/at.cavac.hh2027emu/">HH2027emu</a> <span>The HackerHotel 2027 badge Emulator</span></li>
+              <li><a href="/konsool/app/com.irak4t0n.howboyadvance/">HowBoyAdvance</a> <span>Game Boy Advance emulator for Tanmatsu</span></li>
+              <li><a href="/konsool/app/com.irak4t0n.howboymatsu/">HowBoyMatsu</a> <span>Game Boy Color emulator for Tanmatsu</span></li>
+              <li><a href="/konsool/app/lgbt.sky.imagewag/">ImageWag</a> <span>An image viewer and badge app. Press any key for info on how to use.</span></li>
+              <li><a href="/konsool/app/com.github.sebastius.immich/">Immich</a> <span>Your own Immich photo server on the badge. Browse the timeline and albums and people and…</span></li>
+              <li><a href="/konsool/app/com.annejan.ink/">Ink</a> <span>A 60 second demo. Coloured ink in a tray of water moves with the music and the badge…</span></li>
+              <li><a href="/konsool/app/de.asaril.tanmatsu.ircam/">IR Camera</a> <span>IR Camera using MLX90640 connected to CATT</span></li>
+              <li><a href="/konsool/app/com.annejan.jazz2/">Jazz Jackrabbit 2</a> <span>Jazz Jackrabbit 2 (1998) on the engine Jazz2 Resurrection with music and films and saved…</span></li>
+              <li><a href="/konsool/app/com.annejan.jediknight/">Jedi Knight - Dark Forces II</a> <span>Star Wars Jedi Knight from 1997 and Mysteries of the Sith on OpenJKDF2. Bring your own…</span></li>
+              <li><a href="/konsool/app/at.cavac.key-led-indicator/">Key LED Indicator</a> <span>Blinks LED 5 white for 100ms on every keypress</span></li>
+              <li><a href="/konsool/app/nl.daandobber.kodiremote/">Kodi Remote</a> <span>Kodi remote with media library and now playing information</span></li>
+              <li><a href="/konsool/app/com.annejan.lba2/">Little Big Adventure 2</a> <span>The second adventure of Twinsen (1997) with its music and voices and films on the whole…</span></li>
+              <li><a href="/konsool/app/nl.nicolaielectronics.logicanalyzer/">Logic analyzer</a> <span>8-channel logic analyzer up to 160 MHz on the CATT connector with UART/I2C/SPI decoders…</span></li>
+              <li><a href="/konsool/app/com.annejan.masagin/">Masagin</a> <span>The demo by Neuro and Farbrausch from 2008. An invitation to NVScene in sixteen short…</span></li>
+              <li><a href="/konsool/app/com.annejan.moo/">Master of Orion</a> <span>Master of Orion (1993) on the 1oom engine. Bring your own data - the LBX files and…</span></li>
+              <li><a href="/konsool/app/nl.daandobber.matrixmatsu/">MatrixMatsu</a> <span>Matrix chat client for Tanmatsu</span></li>
+              <li><a href="/konsool/app/com.irak4t0n.matsumonstermesh/">MatsuMonsterMesh</a> <span>GBC emulator and Pokemon mesh battles via LoRa</span></li>
+              <li><a href="/konsool/app/hu.zh4ck.matter/">Matter comms</a> <span>Commission and control Matter/Thread devices github.com/Z6543/tanmatsu-matter/</span></li>
+              <li><a href="/konsool/app/nl.cj.meshcore/">MeshCore</a> <span>LoRa-mesh chat with DM channels nodes GPS and QR.</span></li>
+              <li><a href="/konsool/app/nl.mansoft.micropython/">Micropython</a> <span>Micropython interpreter</span></li>
+              <li><a href="/konsool/app/com.github.sebastius.mmbasic/">MMBasic</a> <span>A modern BASIC with graphics and sound and a full screen editor. MMBasic for Linux on…</span></li>
+              <li><a href="/konsool/app/com.github.sebastius.modplayer/">MOD Player</a> <span>Tracker music player for MOD and XM and S3M and IT files from /sd/mods. Pattern view and…</span></li>
+              <li><a href="/konsool/app/nl.mansoft.mqtt/">MQTT demo</a> <span>MQTT demo</span></li>
+              <li><a href="/konsool/app/fi.ps.multimesh/">MultiMesh</a> <span>Mesh communications for MeshCore and Meshtastic - switched with one key.</span></li>
+              <li><a href="/konsool/app/at.cavac.musicplayer/">Music Player</a> <span>Background MP3 music player for files in /sd/music</span></li>
+              <li><a href="/konsool/app/at.cavac.musicalkeyboard/">Musical Keyboard GL</a> <span>Use the Tanmatsu as a 1 octave piano</span></li>
+              <li><a href="/konsool/app/nl.daandobber.musicmaker/">MusicMaker</a> <span>Groovebox and tracker for Tanmatsu</span></li>
+              <li><a href="/konsool/app/nl.daandobber.musicplayer/">MusicPlayer</a> <span>Audio player with visualizers and Last.fm scrobbling</span></li>
+              <li><a href="/konsool/app/net.scheffers.neiro/">Neiro</a> <span>8-voice Juno-style virtual-analog polyphonic synthesizer. Play via USB MIDI / DAW /…</span></li>
+              <li><a href="/konsool/app/nl.nicolaielectronics.nfctoolbox/">NFC toolbox</a> <span>Read and write NFC cards with an ACR122U or ACR1222L USB reader</span></li>
+              <li><a href="/konsool/app/com.annejan.nightshift/">Night Shift</a> <span>A demoscene demo of two minutes. The two large cores sleep and the small low-power core…</span></li>
+              <li><a href="/konsool/app/team.badge.nofrendo/">Nofrendo NES emulator</a> <span>NES emulator. Pick a .nes ROM from the SD card or the internal storage in the file…</span></li>
+              <li><a href="/konsool/app/com.annejan.nurdandnew2026/">NURD AND NEW 2026</a> <span>The invitation to NURD AND NEW 2026 - the new years week of NURDspace in Wageningen (28…</span></li>
+              <li><a href="/konsool/app/com.github.sebastius.omf/">One Must Fall 2097</a> <span>The 1994 robot fighting game (freeware since 1999) on OpenOMF - one or two players on…</span></li>
+              <li><a href="/konsool/app/com.annejan.opendune/">OpenDUNE</a> <span>Dune II (1992) on the OpenDUNE engine with sound effects. Play with a USB mouse. Bring…</span></li>
+              <li><a href="/konsool/app/nl.daandobber.openjazz/">OpenJazz</a> <span>Jazz Jackrabbit engine for Tanmatsu</span></li>
+              <li><a href="/konsool/app/com.annejan.openlara/">OpenLara</a> <span>The open source engine for the classic Tomb Raider games. Bring your own game data…</span></li>
+              <li><a href="/konsool/app/com.annejan.openttd/">OpenTTD</a> <span>OpenTTD 1.0.5 - the free transport game after Transport Tycoon Deluxe - with the free…</span></li>
+              <li><a href="/konsool/app/com.annejan.openxcom/">OpenXcom</a> <span>X-COM UFO Defense and Terror from the Deep on OpenXcom with music and sound. Bring your…</span></li>
+              <li><a href="/konsool/app/nl.nicolaielectronics.pc98/">PC-98 emulator</a> <span>PC-98 emulator with 286 and 386 support based on Neko Project 21/W</span></li>
+              <li><a href="/konsool/app/com.annejan.picodrive/">PicoDrive</a> <span>Sega Mega Drive / Genesis and Master System and Game Gear emulator - PicoDrive. Bring…</span></li>
+              <li><a href="/konsool/app/com.annejan.pinball/">Pinball Fantasies - Dreams - Illusions - Epic</a> <span>29 tables of Pinball Fantasies and Dreams and Illusions and Epic Pinball. Scrolling view…</span></li>
+              <li><a href="/konsool/app/at.cavac.placeinvaders/">Place Invaders GL</a> <span>Shoot them Marsians!</span></li>
+              <li><a href="/konsool/app/at.cavac.pogn/">POGN GL</a> <span>Sort of but not really tennis</span></li>
+              <li><a href="/konsool/app/com.annejan.portals/">Portals</a> <span>Portal puzzles in twenty-one test chambers and stories</span></li>
+              <li><a href="/konsool/app/at.cavac.powerinfo/">Power Info</a> <span>Displays system voltage in status bar</span></li>
+              <li><a href="/konsool/app/com.annejan.prehistorik2/">Prehistorik 2</a> <span>The platform game Prehistorik 2 on the blues engine by cyxx with music and effects.…</span></li>
+              <li><a href="/konsool/app/com.annejan.pop/">Prince of Persia</a> <span>Prince of Persia (1989) on the SDLPoP engine. Bring your own data - copy all .DAT files…</span></li>
+              <li><a href="/konsool/app/com.annejan.quake/">Quake</a> <span>Quake (1996) with sound and CD music. Bring your own data - id1/pak0.pak and pak1.pak…</span></li>
+              <li><a href="/konsool/app/com.annejan.quake2/">Quake II</a> <span>Quake II (1997) with sound and CD music. Also plays The Reckoning and Ground Zero. Bring…</span></li>
+              <li><a href="/konsool/app/com.annejan.quake3/">Quake III Arena</a> <span>Quake III Arena (1999) with bots and sound on ioquake3 and a software OpenGL. 10 to 20…</span></li>
+              <li><a href="/konsool/app/at.cavac.racethesynth/">Race the Synth GL</a> <span>Race the Sun but with more Synth</span></li>
+              <li><a href="/konsool/app/com.annejan.redalert/">Red Alert</a> <span>Command &amp; Conquer Red Alert on Vanilla Conquer with sound and USB mouse. LAN play is…</span></li>
+              <li><a href="/konsool/app/com.annejan.redneckrampage/">Redneck Rampage</a> <span>Redneck Rampage (Xatrix 1997) on the Rednukem engine. Bring your own data - copy…</span></li>
+              <li><a href="/konsool/app/com.annejan.rct/">RollerCoaster Tycoon 2</a> <span>RollerCoaster Tycoon 2 (2002) on OpenRCT2 0.3.5.1 with sound. USB mouse and the…</span></li>
+              <li><a href="/konsool/app/at.cavac.santasrun/">Santas Run</a> <span>Santa on his yearly delivery run</span></li>
+              <li><a href="/konsool/app/at.cavac.screenshot/">Screenshot</a> <span>Capture screenshots with LOGO-P and saves to SD Card</span></li>
+              <li><a href="/konsool/app/com.annejan.scummvm/">ScummVM</a> <span>Adventures and RPGs on ScummVM. LucasArts and Humongous - Sierra AGI to SCI32…</span></li>
+              <li><a href="/konsool/app/com.github.sebastius.fetch/">SD Fetch</a> <span>Downloads a list of files over WiFi to the SD card. Put URLs and target paths in…</span></li>
+              <li><a href="/konsool/app/com.github.n0p.sdr-dv/">SDR DMR/TETRA</a> <span>RTL-SDR receiver with spectrum and waterfall - NFM / AM / SSB / WFM - DMR and TETRA…</span></li>
+              <li><a href="/konsool/app/com.github.psychic-nl.tanmatsu-serial-terminal/">Serial terminal</a> <span>USB-A serial terminal for FTDI PL2303 CH34x and CDC-ACM adapters</span></li>
+              <li><a href="/konsool/app/com.annejan.shadowwarrior/">Shadow Warrior</a> <span>Shadow Warrior (1997) on JFShadowWarrior with sound and music. Bring your own data…</span></li>
+              <li><a href="/konsool/app/com.github.siviqt.spacebattles/">Spacebattles</a> <span>Remake of Battleships board game</span></li>
+              <li><a href="/konsool/app/nl.mansoft.spiro/">Spirograph</a> <span>Spirograph</span></li>
+              <li><a href="/konsool/app/com.github.sebastius.sshterm/">SSH Terminal</a> <span>SSH client with an address book and keys made on the badge or imported. xterm-256color…</span></li>
+              <li><a href="/konsool/app/nl.nickbouwhuis.sshmatsu/">SSHmatsu</a> <span>SSH client for Tanmatsu. Interactive shell over WiFi with keyboard and terminal display.</span></li>
+              <li><a href="/konsool/app/at.cavac.startup/">Startup Sound</a> <span>Plays sound at startup</span></li>
+              <li><a href="/konsool/app/com.annejan.supaplex/">Supaplex</a> <span>Supaplex (1991) on OpenSupaplex with music and sound. The freeware game data comes along…</span></li>
+              <li><a href="/konsool/app/com.annejan.snes/">Super Nintendo</a> <span>Super Nintendo (SNES) emulator - snes9x from pico-snesPlus and Adafruit Retro_Metro.…</span></li>
+              <li><a href="/konsool/app/com.annejan.supertux/">SuperTux</a> <span>Run and jump with Tux through 26 levels of Antarctica and two bonus islands. SuperTux…</span></li>
+              <li><a href="/konsool/app/com.annejan.freesynd/">Syndicate</a> <span>Syndicate (1993) on the FreeSynd engine. Bring your own data - the files of the DATA…</span></li>
+              <li><a href="/konsool/app/at.cavac.showreel/">SynthEngine Showreel</a> <span>Demo reel for SynthEngine3D</span></li>
+              <li><a href="/konsool/app/at.cavac.synthminer/">SynthMiner</a> <span>Mine build and survive in a block world</span></li>
+              <li><a href="/konsool/app/com.annejan.systemshock/">System Shock</a> <span>System Shock (1994) on Shockolate with music and USB mouse. Bring your own data - copy…</span></li>
+              <li><a href="/konsool/app/hu.zh4ck.tirc/">T-IRC</a> <span>Minimal IRC client</span></li>
+              <li><a href="/konsool/app/at.cavac.tadoom/">TaDOOM</a> <span>Tanmatsu DOOM</span></li>
+              <li><a href="/konsool/app/fi.oh1w.tanmatsu-sdr/">Tanmatsu SDR</a> <span>RTL-SDR (v3/v4) receiver with BCFM / NFM / AM / SSB / 144.800 APRS and Meshtastic…</span></li>
+              <li><a href="/konsool/app/at.cavac.tanmatype/">Tanmatype camera</a> <span>Take photos and record H.264 videos to the SD card</span></li>
+              <li><a href="/konsool/app/com.github.siviqt.tanradio/">TanRadio</a> <span>Internet radio player for Tanmatsu</span></li>
+              <li><a href="/konsool/app/com.github.sebastius.teletekst/">Teletekst</a> <span>NOS Teletekst over WiFi. Type a page number and browse with the arrow keys. Follow links…</span></li>
+              <li><a href="/konsool/app/com.annejan.settlers2/">The Settlers II</a> <span>The Settlers II on the Return to the Roots engine. Bring your own data - the DATA and…</span></li>
+              <li><a href="/konsool/app/com.annejan.uqm/">The Ur-Quan Masters</a> <span>Star Control II as The Ur-Quan Masters - explore - talk - fight. Bring the free content…</span></li>
+              <li><a href="/konsool/app/at.cavac.thecube/">TheCube GL</a> <span>The Cube demo</span></li>
+              <li><a href="/konsool/app/com.annejan.themehospital/">Theme Hospital</a> <span>Build and run a hospital with CorsixTH - the open source engine for Theme Hospital…</span></li>
+              <li><a href="/konsool/app/com.github.sebastius.tiberiandawn/">Tiberian Dawn</a> <span>Command &amp; Conquer on Vanilla Conquer with sound and USB mouse. Bring your own data - the…</span></li>
+              <li><a href="/konsool/app/com.annejan.tic80/">TIC-80</a> <span>Fantasy computer for making playing and sharing tiny games. Write carts in Lua with…</span></li>
+              <li><a href="/konsool/app/com.annejan.tiefighter/">TIE Fighter</a> <span>Star Wars TIE Fighter from 1995 on the OpenTIE engine with music and speech. Keyboard or…</span></li>
+              <li><a href="/konsool/app/com.annejan.titus/">Titus the Fox</a> <span>The platform games Titus the Fox and Moktar on the OpenTitus engine with AdLib music.…</span></li>
+              <li><a href="/konsool/app/com.annejan.totala/">Total Annihilation</a> <span>Total Annihilation (1997) from the Byte Tactics decompilation. Bring your own game…</span></li>
+              <li><a href="/konsool/app/com.annejan.kingdoms/">Total Annihilation Kingdoms</a> <span>Skirmish battles of Total Annihilation Kingdoms (1999) on the OpenKingdoms engine. Bring…</span></li>
+              <li><a href="/konsool/app/gb.heathenuk.trackmatsu/">Trackmatsu</a> <span>Tracker and VGM music player</span></li>
+              <li><a href="/konsool/app/at.cavac.turret/">Turret</a> <span>Plays turret sounds when device is picked up or put down</span></li>
+              <li><a href="/konsool/app/com.annejan.tuxracer/">Tux Racer</a> <span>Slide a penguin down 13 courses of snow and ice and catch herring. Unofficial port of…</span></li>
+              <li><a href="/konsool/app/com.lunardr4gn.typewriter/">Typewriter</a> <span>Text/HEX editor for the Tanmatsu</span></li>
+              <li><a href="/konsool/app/com.annejan.tyrian/">Tyrian 2000</a> <span>The vertical shoot-em-up Tyrian 2000 on the OpenTyrian2000 engine with music and effects…</span></li>
+              <li><a href="/konsool/app/com.annejan.ultima7/">Ultima VII</a> <span>Ultima VII - The Black Gate and Serpent Isle - on the Exult engine. Bring your own game…</span></li>
+              <li><a href="/konsool/app/com.annejan.unbroken/">Unbroken</a> <span>A demoscene demo of three minutes that is one single line from the first second to the…</span></li>
+              <li><a href="/konsool/app/at.cavac.paperclips/">Universal Paperclips GL</a> <span>Universal Paperclips - EARLY ACCESS UNFINISHED</span></li>
+              <li><a href="/konsool/app/com.annejan.unreal/">Unreal</a> <span>Unreal (1998) and Unreal Tournament (1999) on SurrealEngine with sound and music. Bring…</span></li>
+              <li><a href="/konsool/app/nl.nicolaielectronics.usbserial/">USB CDC serial port</a> <span>USB to serial port converter app using pins on the CATT port</span></li>
+              <li><a href="/konsool/app/nl.nicolaielectronics.usbmsc/">USB disk drive</a> <span>Makes the internal FAT filesystem and SD card available over USB as a mass storage device</span></li>
+              <li><a href="/konsool/app/com.annejan.usb-hid-host/">USB HID host</a> <span>See exactly what a USB keyboard / mouse / gamepad reports.</span></li>
+              <li><a href="/konsool/app/nl.nicolaielectronics.keyboard/">USB HID keyboard</a> <span>USB HID keyboard</span></li>
+              <li><a href="/konsool/app/nl.mansoft.vt01a/">VT01A</a> <span>VT01A Terminal emulator</span></li>
+              <li><a href="/konsool/app/com.wadamesh.wadamesh/">WadaMesh</a> <span>MeshCore client running LoRa Wi-Fi &amp; Bluetooth at once. A standalone unit and phone…</span></li>
+              <li><a href="/konsool/app/com.github.sebastius.weather/">Weather station</a> <span>Temperature and humidity and air pressure from the BME690 sensor plus an air quality…</span></li>
+              <li><a href="/konsool/app/nl.cj.wifianalyzer/">WiFi Analyzer</a> <span>2.4 GHz WiFi scanner</span></li>
+              <li><a href="/konsool/app/de.saarbastler.wifiscanner/">WifiScanner</a> <span>2.4 GHz Wifi Scanner</span></li>
+              <li><a href="/konsool/app/com.annejan.wc1/">Wing Commander</a> <span>Wing Commander (1990) with Secret Missions 1 and 2 on the wc1-re engine with AdLib music…</span></li>
+              <li><a href="/konsool/app/com.annejan.wipeout/">wipEout</a> <span>wipEout from 1995 on the wipEout Rewrite by phoboslab - about 35 fps. Bring your own…</span></li>
+              <li><a href="/konsool/app/com.annejan.xwing/">X-Wing</a> <span>Star Wars X-Wing from 1994 on the OpenXW engine with music and speech. Keyboard or USB…</span></li>
+              <li><a href="/konsool/app/at.cavac.zoetrope/">Zotoropu</a> <span>H.264/MJPEG video player</span></li>
+            </ul>
+            <!-- konsool-apps:end -->
+          </div>
+          <div id="none" class="chips" hidden><span></span><button type="button">every category</button></div>
         </section>
-
-        <section id="apps" class="cards" aria-label="Apps">
-          <p>Loading the app repository…</p>
-        </section>
-        <p id="none" hidden>No app matches.</p>
 
         <p class="made">Made with Claude: this page was written with an AI. The apps are their makers' own; this page only fetches them from <a href="https://tanmatsu.cloud/">tanmatsu.cloud</a>, as the Konsool would. See also <a href="/portals/">Portals</a>, <a href="/tic80/">TIC-80</a> and the <a href="/retro/">retro weekend</a>: six PC classics on the Tanmatsu.</p>
       </main>
@@ -83,7 +1264,7 @@
       <article class="card">
         <img class="icon" width="64" height="64" alt="" loading="lazy" />
         <div class="body">
-          <h4 class="name"><a></a></h4>
+          <h3 class="name"><a></a></h3>
           <p class="facts"></p>
           <p class="about"></p>
           <details class="more"><summary>More</summary><dl></dl></details>

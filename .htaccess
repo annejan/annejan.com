@@ -2,8 +2,9 @@
 ErrorDocument 404 /error/404.html
 
 # The repository's own files are not part of the site: its history, its checks, their tools,
-# and the BadgeLink client's tests.
+# the BadgeLink client's tests, and the script that writes the app pages.
 RedirectMatch 404 ^/(\.git|\.github|node_modules|konsool/test)(/|$)
+RedirectMatch 404 ^/konsool/build-pages\.py$
 
 # The new pages need nothing inline, so they get a strict policy. The old demos
 # elsewhere on the site keep the server's looser one.
@@ -24,6 +25,13 @@ RedirectMatch 404 ^/(\.git|\.github|node_modules|konsool/test)(/|$)
 <If "%{REQUEST_URI} =~ m#^/(portals|tic80|konsool|retro)/(index\.html)?$#">
     Header set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://apps.tanmatsu.cloud; font-src 'self'; media-src 'self'; connect-src 'self' https://apps.tanmatsu.cloud; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
     Header set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(self)"
+</If>
+
+# One app's page (/konsool/app/<slug>/, konsool/build-pages.py): plain HTML, with the app's icon
+# from the app repository. No USB: its Install button is the store's.
+<If "%{REQUEST_URI} =~ m#^/konsool/app/[A-Za-z0-9][A-Za-z0-9._-]*/(index\.html)?$#">
+    Header set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://apps.tanmatsu.cloud; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+    Header set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
 </If>
 
 # Compress every text type (Debian's deflate.conf does not reach this vhost).

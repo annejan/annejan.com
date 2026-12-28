@@ -187,6 +187,8 @@ html.ajb-trace #mark { opacity: 0.16; transition: opacity 0.4s; }
 .icon.badgeteam { --icon: url(/logos/badgeteam.png); }
 .icon.aidtoukraine { --icon: url(/logos/aidtoukraine.png); }
 .icon.konsool { --icon: url(/logos/konsool.png); }
+/* The Konsool with apps on its screen: the app store. */
+.icon.konsool-apps { --icon: url(/logos/konsool-apps.png); }
 .icon.portals { --icon: url(/logos/portals.png); }
 .icon.tic80 { --icon: url(/logos/tic80.png); }
 .icon.pouet { --icon: url(/logos/pouet.svg); }

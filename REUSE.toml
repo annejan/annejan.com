@@ -11,6 +11,7 @@ path = [
     "**.css",
     ".github/**",
     "konsool/test/**",
+    "konsool/build-pages.py",
     ".htaccess",
     ".gitignore",
     "robots.txt",
@@ -132,9 +133,9 @@ path = ["portals/portals-startup.mp4", "portals/poster.webp", "portals/stories/*
 SPDX-FileCopyrightText = "2026 Anne Jan Brouwer"
 SPDX-License-Identifier = "MIT"
 
-# The Konsool, Portals and TIC-80 icons on the front page: drawn for this site.
+# The Konsool, Konsool apps, Portals and TIC-80 icons on the front page: drawn for this site.
 [[annotations]]
-path = ["logos/konsool.png", "logos/portals.png", "logos/tic80.png"]
+path = ["logos/konsool.png", "logos/konsool-apps.png", "logos/portals.png", "logos/tic80.png"]
 SPDX-FileCopyrightText = "2026 Anne Jan Brouwer"
 SPDX-License-Identifier = "CC-BY-4.0"
 
@@ -151,4 +152,11 @@ SPDX-License-Identifier = "MIT"
 [[annotations]]
 path = ["retro/*.webp", "retro/og.jpg"]
 SPDX-FileCopyrightText = "2026 Anne Jan Brouwer"
+SPDX-License-Identifier = "LicenseRef-AllRightsReserved"
+
+# The Konsool store's share image: app icons from the Konsool's app repository
+# (apps.tanmatsu.cloud), each its maker's, so not under a free licence.
+[[annotations]]
+path = "konsool/og.png"
+SPDX-FileCopyrightText = "2026 Anne Jan Brouwer, and the apps' makers"
 SPDX-License-Identifier = "LicenseRef-AllRightsReserved"

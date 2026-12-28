@@ -24,7 +24,8 @@ const axeSource = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 
 const BASE = process.argv[2] || 'http://localhost:8000';
 const SITE = 'https://annejan.com';
-const PAGES = ['/', '/portfolio/', '/portfolio/nl/', '/portfolio/uk/', '/portfolio/de/', '/konsool/', '/portals/', '/retro/', '/tic80/', '/ai-key/', '/sunA/', '/error/404.html'];
+// One app's own page stands in for all of them (konsool/build-pages.py writes them alike).
+const PAGES = ['/', '/portfolio/', '/portfolio/nl/', '/portfolio/uk/', '/portfolio/de/', '/konsool/', '/konsool/app/com.annejan.doom/', '/portals/', '/retro/', '/tic80/', '/ai-key/', '/sunA/', '/error/404.html'];
 // On the server, but not in this repository: the old demos, talks and the 40 page. Checked on
 // the live site when it can be reached, and only as a warning: it is not this repository's.
 const ELSEWHERE = ['/40/', '/media/360/', '/media/The%20Badge%20Is%20the%20Demo.odp', '/bagger/', '/baggerParty/',
@@ -61,6 +62,7 @@ const app = (slug, name) => ({
     application: [{ type: 'appfs', targets: ['konsool'], revision: 1 }] },
 });
 const APPS = [app('com.example.one', 'One'), app('com.example.two', 'Two')];
+const PIXEL = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGNgYGD4DwABBAEAwS2OUAAAAABJRU5ErkJggg==', 'base64');
 
 const browser = await chromium.launch();
 
@@ -85,6 +87,8 @@ async function open(path, { viewport = { width: 1280, height: 800 }, axe = false
     const one = url.match(/\/v1\/projects\/([^/?]+)/);
     if (one) return route.fulfill({ json: app(decodeURIComponent(one[1]), 'Some app').project });
     if (url.includes('/v1/projects')) return route.fulfill({ json: APPS });
+    // An app's icon (on its own page, /konsool/app/<slug>/): a pixel will do.
+    if (url.endsWith('.png')) return route.fulfill({ contentType: 'image/png', body: PIXEL });
     return route.fulfill({ status: 404 });
   });
   await page.route('https://www.youtube-nocookie.com/**', (route) => route.fulfill({ body: '' }));
@@ -162,12 +166,18 @@ console.log('Links');
     if (isElsewhere(to.path)) { elsewhere.add(to.path); continue; }
     const text = await get(to.path);
     if (text === null) { fail(`${from}: ${to.path} is not there`); continue; }
+    // /konsool/#<slug>: its card is drawn by store.js, but the page's own list of every app
+    // (konsool/build-pages.py) has a link to the app's page, so the app is known.
+    if (to.path === '/konsool/' && to.path !== from && to.hash && !SCRIPTED.includes(`${to.path}#${to.hash}`)) {
+      if (!text.includes(`href="/konsool/app/${to.hash}/"`)) fail(`${from}: ${to.path}#${to.hash}: no such app in /konsool/'s list`);
+      continue;
+    }
     if (to.hash && to.path !== from && !SCRIPTED.includes(`${to.path}#${to.hash}`)) {
       const id = decodeURIComponent(to.hash).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       if (!new RegExp(`\\sid="${id}"`).test(text)) fail(`${from}: ${to.path}#${to.hash}: no such id`);
     }
   }
-  check(!failures.some((f) => / is not there|no such id$/.test(f)), `every link into this site leads somewhere (${seen.size} checked)`);
+  check(!failures.some((f) => / is not there|no such (id|app in \/konsool\/'s list)$/.test(f)), `every link into this site leads somewhere (${seen.size} checked)`);
 
   // The sitemap: every page in it, and nothing in it that is not there.
   const sitemap = await get('/sitemap.xml');
