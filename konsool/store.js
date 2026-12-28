@@ -122,7 +122,7 @@
     const where = have ? have.base.split('/')[1] : null;
     if (!have) {
       if (p.int) add('Install', 'install', (bl, step) => install(bl, e, 'int', step));
-      if (p.sd) add(p.int ? 'On SD card' : 'Install on SD card', p.int ? 'alt' : 'install', (bl, step) => install(bl, e, 'sd', step));
+      if (p.sd) add('Install on SD card', p.int ? 'alt' : 'install', (bl, step) => install(bl, e, 'sd', step));
     } else {
       if (isNewer(e)) add(`Go back to ${e.project.version}`, 'alt', (bl, step) => install(bl, e, where, step));
       else add(hasUpdate(e) ? `Update to ${e.project.version}` : 'Install again', hasUpdate(e) ? 'install' : 'alt', (bl, step) => install(bl, e, where, step));
@@ -272,7 +272,7 @@
   }
 
   // Categories as the repository spells them, give or take case and spaces.
-  const ALIAS = { demos: 'demo' };
+  const ALIAS = { demos: 'demo', media: 'multimedia', event_related: 'event' };
   const catsOf = (e) => [...new Set((e.project.categories || []).map((c) => { const k = String(c).trim().toLowerCase(); return ALIAS[k] || k; }))];
 
   function matches(e) {
@@ -367,7 +367,7 @@
     for (const [value, label, n] of all) {
       const b = document.createElement('button');
       b.type = 'button';
-      b.textContent = `${label} ${n}`;
+      b.textContent = `${label.replace(/_/g, ' ')} ${n}`;
       b.setAttribute('aria-pressed', String(value === category));
       b.addEventListener('click', () => {
         category = value;
@@ -402,6 +402,8 @@
       state = await Konsool.scan(bl, (path) => say(`Looking at ${path}…`));
       connectButton.textContent = 'Look again';
       sayState();
+      // Connected once: next time the steps stay folded away.
+      try { localStorage.setItem('konsool.connected', '1'); } catch (_) { /* private mode */ }
     } catch (e) {
       say(Konsool.explain(e), 'error');
     } finally {
@@ -423,6 +425,8 @@
     });
   }
   search.addEventListener('input', filter);
+
+  try { if (localStorage.getItem('konsool.connected')) $('#howto').open = false; } catch (_) { /* private mode */ }
 
   if (!('usb' in navigator)) {
     connectButton.disabled = true;

@@ -41,12 +41,15 @@
       <main class="store">
         <section class="konsool" aria-labelledby="connect-title">
           <h3 id="connect-title">Your Konsool</h3>
-          <p>Every app in the Konsool's app repository, the one its launcher's app store uses. Install, update or remove them from here, over USB. New to the Konsool? <a href="https://badge.team/docs/badges/konsool/">Badge.Team's Konsool docs</a>. No Konsool yet? It is made and sold by <a href="https://nicolaielectronics.nl/tanmatsu/">Nicolai Electronics, as the Tanmatsu</a>.</p>
-          <ol>
-            <li>Connect the Konsool to this computer with USB.</li>
-            <li>On the Konsool, press the purple diamond: a USB icon shows top right. That is BadgeLink mode.</li>
-            <li>Press <strong>Connect</strong> and pick <strong>Tanmatsu</strong> in the list (that is your Konsool), to see what it has. Or press Install on any app.</li>
-          </ol>
+          <details id="howto" class="howto" open>
+            <summary>How it works</summary>
+            <p>Every app in the Konsool's app repository, the one its launcher's app store uses. Install, update or remove them from here, over USB. New to the Konsool? <a href="https://badge.team/docs/badges/konsool/">Badge.Team's Konsool docs</a>. No Konsool yet? It is made and sold by <a href="https://nicolaielectronics.nl/tanmatsu/">Nicolai Electronics, as the Tanmatsu</a>.</p>
+            <ol>
+              <li>Connect the Konsool to this computer with USB.</li>
+              <li>On the Konsool, press the purple diamond: a USB icon shows top right. That is BadgeLink mode.</li>
+              <li>Press <strong>Connect</strong> and pick <strong>Tanmatsu</strong> in the list (that is your Konsool), to see what it has. Or press Install on any app.</li>
+            </ol>
+          </details>
           <div class="actions">
             <button type="button" id="connect" class="install">Connect</button>
             <button type="button" id="update-all" class="install" hidden>Update all</button>
@@ -85,10 +88,10 @@
           <p class="about"></p>
           <details class="more"><summary>More</summary><dl></dl></details>
           <p class="badge" hidden></p>
-          <div class="actions"></div>
-          <div class="progress" role="progressbar" aria-label="Install progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><div class="bar"></div></div>
-          <p class="line" role="status"></p>
         </div>
+        <div class="actions"></div>
+        <div class="progress" role="progressbar" aria-label="Install progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><div class="bar"></div></div>
+        <p class="line" role="status"></p>
       </article>
     </template>
   </body>
