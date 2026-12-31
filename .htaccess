@@ -5,6 +5,8 @@ ErrorDocument 404 /error/404.html
 # the BadgeLink client's tests, and the script that writes the app pages.
 RedirectMatch 404 ^/(\.git|\.github|node_modules|konsool/test)(/|$)
 RedirectMatch 404 ^/konsool/build-pages\.py$
+# The 2016 360 test videos moved to their own site (removed here 2026-12-31).
+RedirectMatch 301 ^/media/360(/.*)?$ https://test360.etv.cx/
 
 # The new pages need nothing inline, so they get a strict policy. The old demos
 # elsewhere on the site keep the server's looser one.
